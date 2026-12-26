@@ -168,7 +168,7 @@ Cocos URL 规则（本轮验证有效，含 native 版本号）：
 |---|---|---|
 | 资源点对账 | 每个 Cocos 应用：config.paths 总数 vs 落盘文件 | 4/4 应用 paths 全对，**缺 0 文件**（`verify_cocos.json`） |
 | Range 抽检 | 每应用随机 25~23 个资源 URL 发 `Range: bytes=0-1023` | 全部可用；返回 **206 或 200**（CDN 对部分小文件忽略 Range 直接回全量），**无 4xx/5xx** |
-| 接口 total 对账 | `list_catalogue_by_parent` 的 `total` vs 实拉 `content` 条数 | 19/19 应用一致（多为 1 条=课程节点，再下钻 `get_subject_cats`） |
+| 接口 total 对账 | `list_catalogue_by_parent` 的 `total` vs 实拉 `content` 条数 | **16/19 应用 total=1 拉 1 一致**；3 个节点（母壳 `tbzzx_ht_1`、Cocos 应用 `gzyy_zsy_1`、频道页 `8727789556765191791`）的 `cat_subject_message` 返回 **HTTP 200 但业务 `code:"500" message:"catalogue is not exist"`** —— 它们本就不承载课程目录，改用其 appId（如 `xxyy_htchsj_1`）即 200。详见 `缺口清单.csv` G17 |
 | 树叶数与页面文案对账 | 自然拼读 L2 "共11讲（全）" vs 树 | 13 节点/11 叶 → 叶子数=讲数 ✓ |
 | 考点数三角对账 | 提分三门 8+67+12 vs 考点通关 47+20+20 | 双侧均 87 ✓ |
 | 词库与发音 | 526 唯一词逐个拼 mp3 URL | **526/526 全 200** |
@@ -186,6 +186,9 @@ Cocos URL 规则（本轮验证有效，含 native 版本号）：
 5. `history/result` 三镜像均 404（服务端未部署）。
 6. 词条图片文件名规律未解开（`{id}.jpg` 变体全 404，发音 mp3 规则正确）。
 7. 追踪测间隔常数 N 在前端不存在（服务端下发）。
+8. `cat_subject_message` 的业务码坑：母壳 `tbzzx_ht_1` / Cocos 应用 `gzyy_zsy_1` / 频道页 `8727789556765191791` 返回 **HTTP 200 + business code 500 `catalogue is not exist`**——按 HTTP 状态码判断"取到了"会误判，必须读 body 的 `code`。
+
+> 上述每一条的**原始依据**（请求 URL、HTTP 状态码、返回体原文，三镜像 × 双 UA 各一行）都写在 `缺口清单.csv` 的「原因原文」列，入库线可据此自行分四类：付费墙挡住 / 源站没上线 / 本轮没取 / 声明了但 404。`本轮没取`（拓展区 6 卡，设备掉线）与`取不到`是分开记的两类，没有混写。
 
 ---
 

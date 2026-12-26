@@ -68,6 +68,14 @@ META = [
   "难点→能力参数", "rules/aporia_ability.json × 5 主机", rawof("G15"), "无需再取：内容就是空数组"),
  ("G16", "自适应提分 题库枚举", "取不到", "路径未命中待重试（题目服务端按轮下发）",
   "题库/学案全集", "scheme/data、wrongWord 多路径 × 带/不带 token", rawof("G16"), "做题流程内抓包取当轮 scheme；或申请内容侧协助"),
+ ("G17", "非课程目录型节点（母壳 tbzzx_ht_1 / Cocos 应用 gzyy_zsy_1 / 频道页 8727789556765191791）", "取不到",
+  "声明了但无目录（HTTP 200 但业务 code=500 catalogue is not exist）",
+  "课程目录树（这三类节点本就不承载 catalogue）",
+  "cat_subject_message?appId=（3 个 id 各一次，带 token）",
+  "GET https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/cat_subject_message?appId=tbzzx_ht_1 -> HTTP 200 | {\"code\":\"500\",\"message\":\"catalogue is not exist\",\"subCode\":\"500\",\"subMsg\":\"url=https://api.youxuegaoshou.com:9080/rms/v1/catalogue/cat_subject_message,message=catalogue is not exist\"}。"
+  "同一返回体亦出现于 appId=gzyy_zsy_1 与 parentIds=8727789556765191791。"
+  "对照：appId=xxyy_htchsj_1 -> HTTP 200 {\"code\":\"200\",\"message\":\"操作成功\"} 且 children=1。",
+  "无需再取：搜索目录请用其 appId（如 xxyy_htchsj_1），壳 id 不承载 catalogue"),
 ]
 
 OUT = os.path.join(ROOT, "缺口清单.csv")
