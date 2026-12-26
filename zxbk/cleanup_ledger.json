@@ -1,0 +1,27 @@
+{
+ "before": {
+  "bytes": 182771417,
+  "files": 2785
+ },
+ "after": {
+  "bytes": 2866865,
+  "files": 151
+ },
+ "deleted": [
+  {
+   "path": "raw",
+   "files": 2100,
+   "bytes": 91939632
+  },
+  {
+   "path": "zsy/audio",
+   "files": 526,
+   "bytes": 11842207
+  },
+  {
+   "path": "_tar",
+   "files": 8,
+   "bytes": 76122713
+  }
+ ]
+}
