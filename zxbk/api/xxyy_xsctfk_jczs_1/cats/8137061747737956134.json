@@ -1,0 +1,334 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "id": "8137061747737956134",
+  "name": "基础知识",
+  "type": 5,
+  "isNew": 1,
+  "duration": 0,
+  "appendixItem": {},
+  "itemDTOList": [
+   {
+    "tagId": "1396297940598822",
+    "enumCode": "8"
+   },
+   {
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "tagId": "1479283222511655",
+    "enumCode": "1479283222511719",
+    "enumName": "不带封面",
+    "tagName": "课程目录展示样式"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "2",
+    "enumName": "联通vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   }
+  ],
+  "childList": [
+   {
+    "id": "8137061747737956135",
+    "name": "语音",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8137061747737956134",
+    "parentName": "基础知识",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "8137061747737956137",
+      "name": "1. 字母",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8137061747737956135",
+      "parentName": "语音",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8137061747737956138",
+      "name": "2. 音素与音标",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8137061747737956135",
+      "parentName": "语音",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8137061747737956139",
+      "name": "3. 音节",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8137061747737956135",
+      "parentName": "语音",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8137061747737956140",
+      "name": "4. 拼读规则",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8137061747737956135",
+      "parentName": "语音",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8137061747737956141",
+      "name": "5. 朗读规则",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8137061747737956135",
+      "parentName": "语音",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "8137061747737956136",
+    "name": "文化与常识",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8137061747737956134",
+    "parentName": "基础知识",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "8137061747737956142",
+      "name": "6. 文化常识类",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8137061747737956136",
+      "parentName": "文化与常识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8137061747737956143",
+      "name": "7. 文化差异类",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8137061747737956136",
+      "parentName": "文化与常识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8137061747737956144",
+      "name": "8. 谚语习语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8137061747737956136",
+      "parentName": "文化与常识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   }
+  ]
+ }
+}

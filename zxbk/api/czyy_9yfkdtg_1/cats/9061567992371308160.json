@@ -1,0 +1,1468 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "id": "9061567992371308160",
+  "name": "中考语法考点满分通关",
+  "type": 5,
+  "isNew": 1,
+  "duration": 0,
+  "appendixItem": {},
+  "itemDTOList": [
+   {
+    "tagId": "1396297940598822",
+    "enumCode": "0"
+   },
+   {
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "tagId": "1479283222511655",
+    "enumCode": "1479283222511719",
+    "enumName": "不带封面",
+    "tagName": "课程目录展示样式"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   }
+  ],
+  "childList": [
+   {
+    "id": "9061567992371308161",
+    "name": "名词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308177",
+      "name": "可数名词及其单复数",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308161",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308178",
+      "name": "不可数名词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308161",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308179",
+      "name": "名词所有格",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308161",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308180",
+      "name": "名词词义辨析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308161",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308162",
+    "name": "冠词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308181",
+      "name": "不定冠词a，an",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308162",
+      "parentName": "冠词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308182",
+      "name": "定冠词the",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308162",
+      "parentName": "冠词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308183",
+      "name": "零冠词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308162",
+      "parentName": "冠词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308184",
+      "name": "固定搭配中的冠词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308162",
+      "parentName": "冠词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308163",
+    "name": "代词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308185",
+      "name": "人称代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308163",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308186",
+      "name": "物主代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308163",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308187",
+      "name": "反身代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308163",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308188",
+      "name": "指示代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308163",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308189",
+      "name": "普通不定代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308163",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308190",
+      "name": "复合不定代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308163",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308164",
+    "name": "数词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308191",
+      "name": "基数词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308164",
+      "parentName": "数词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308192",
+      "name": "序数词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308164",
+      "parentName": "数词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308165",
+    "name": "介词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308193",
+      "name": "时间介词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308165",
+      "parentName": "介词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308194",
+      "name": "方位介词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308165",
+      "parentName": "介词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308195",
+      "name": "方式介词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308165",
+      "parentName": "介词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308196",
+      "name": "范围介词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308165",
+      "parentName": "介词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308166",
+    "name": "并列连词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308197",
+      "name": "表并列的连词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308166",
+      "parentName": "并列连词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308198",
+      "name": "表转折的连词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308166",
+      "parentName": "并列连词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308199",
+      "name": "表选择的连词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308166",
+      "parentName": "并列连词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308200",
+      "name": "表因果的连词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308166",
+      "parentName": "并列连词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308167",
+    "name": "形容词和副词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308201",
+      "name": "形容词和副词比较等级",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308167",
+      "parentName": "形容词和副词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308202",
+      "name": "形容词和副词的用法和辨析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308167",
+      "parentName": "形容词和副词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308203",
+      "name": "频度副词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308167",
+      "parentName": "形容词和副词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308168",
+    "name": "动词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308204",
+      "name": "系动词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308168",
+      "parentName": "动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308205",
+      "name": "情态动词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308168",
+      "parentName": "动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308206",
+      "name": "动词词义辨析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308168",
+      "parentName": "动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308207",
+      "name": "动词短语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308168",
+      "parentName": "动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308169",
+    "name": "非谓语动词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308208",
+      "name": "不定式",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308169",
+      "parentName": "非谓语动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308209",
+      "name": "动名词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308169",
+      "parentName": "非谓语动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308210",
+      "name": "分词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308169",
+      "parentName": "非谓语动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308170",
+    "name": "疑问词（组）",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308211",
+      "name": "疑问代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308170",
+      "parentName": "疑问词（组）",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308212",
+      "name": "疑问副词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308170",
+      "parentName": "疑问词（组）",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308213",
+      "name": "疑问词组",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308170",
+      "parentName": "疑问词（组）",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308171",
+    "name": "动词的时态",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308214",
+      "name": "一般现在时",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308171",
+      "parentName": "动词的时态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308215",
+      "name": "现在进行时",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308171",
+      "parentName": "动词的时态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308216",
+      "name": "一般过去时",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308171",
+      "parentName": "动词的时态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308217",
+      "name": "一般将来时",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308171",
+      "parentName": "动词的时态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308218",
+      "name": "过去进行时",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308171",
+      "parentName": "动词的时态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308219",
+      "name": "现在完成时",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308171",
+      "parentName": "动词的时态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308220",
+      "name": "过去将来时",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308171",
+      "parentName": "动词的时态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308221",
+      "name": "过去完成时",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308171",
+      "parentName": "动词的时态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308172",
+    "name": "被动语态",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308222",
+      "name": "一般现在时的被动语态",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308172",
+      "parentName": "被动语态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308223",
+      "name": "一般过去时的被动语态",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308172",
+      "parentName": "被动语态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308224",
+      "name": "一般将来时的被动语态",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308172",
+      "parentName": "被动语态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308225",
+      "name": "含情态动词的被动语态",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308172",
+      "parentName": "被动语态",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308173",
+    "name": "简单句",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308226",
+      "name": "句子成分",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308173",
+      "parentName": "简单句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308227",
+      "name": "简单句的基本句型",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308173",
+      "parentName": "简单句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308228",
+      "name": "there be句型",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308173",
+      "parentName": "简单句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308174",
+    "name": "句子种类",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308229",
+      "name": "疑问句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308174",
+      "parentName": "句子种类",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308230",
+      "name": "感叹句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308174",
+      "parentName": "句子种类",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308231",
+      "name": "祈使句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308174",
+      "parentName": "句子种类",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308175",
+    "name": "主谓一致",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308232",
+      "name": "语法一致",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308175",
+      "parentName": "主谓一致",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308233",
+      "name": "意义一致",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308175",
+      "parentName": "主谓一致",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308234",
+      "name": "就近一致",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308175",
+      "parentName": "主谓一致",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371308176",
+    "name": "复合句",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371308160",
+    "parentName": "中考语法考点满分通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371308235",
+      "name": "宾语从句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308176",
+      "parentName": "复合句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308236",
+      "name": "状语从句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308176",
+      "parentName": "复合句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371308237",
+      "name": "定语从句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371308176",
+      "parentName": "复合句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   }
+  ]
+ }
+}

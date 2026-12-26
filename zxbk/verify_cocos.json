@@ -1,0 +1,137 @@
+{
+ "xxyy_pindu3_1": {
+  "listed_urls": 1169,
+  "on_disk_missing": 0,
+  "bytes_on_disk": 37929494,
+  "bundles_with_config": 18,
+  "config_paths_total": 2065,
+  "config_uuids_total": 3361,
+  "load_log": [
+   "internal:15",
+   "resources:21",
+   "bundle_1:89",
+   "bundle_2:1254",
+   "bundle_3:79",
+   "bundle_4:73",
+   "DuJuXuanTu_1:96",
+   "KaiHuoChe_1:95",
+   "MaoMaoChong_1:123",
+   "TingYinBuCi_1:24",
+   "TingYinXuanTu_1:30",
+   "XuePinDuJiDanCi_1:44",
+   "ZiRanPinDu_GiveMeFive:41",
+   "BuQuanJuZi_1:12",
+   "HuiBen_1:25",
+   "ZiMi_1:17",
+   "ZRPD_Report_1:27",
+   "main:0"
+  ],
+  "range_samples": 25,
+  "range_206": 24,
+  "range_bad": [
+   [
+    "ase_1/xxyy_pindu3_1/assets/internal/index.ee874.js",
+    200
+   ]
+  ]
+ },
+ "xxyy_yinbiao_1": {
+  "listed_urls": 100,
+  "on_disk_missing": 0,
+  "bytes_on_disk": 7466785,
+  "bundles_with_config": 3,
+  "config_paths_total": 83,
+  "config_uuids_total": 350,
+  "load_log": [
+   "internal:15",
+   "resources:68",
+   "main:0"
+  ],
+  "range_samples": 25,
+  "range_206": 22,
+  "range_bad": [
+   [
+    "1919cd-eba6-491b-97a1-58b311befbfd.b2607/ARIAL.ttf",
+    200
+   ],
+   [
+    "elease_1/xxyy_yinbiao_1/assets/main/index.a77ad.js",
+    200
+   ],
+   [
+    "ase_1/xxyy_yinbiao_1/assets/main/config.a77ad.json",
+    200
+   ]
+  ]
+ },
+ "xxyy_xscgfcsg_1": {
+  "listed_urls": 99,
+  "on_disk_missing": 0,
+  "bytes_on_disk": 3019417,
+  "bundles_with_config": 3,
+  "config_paths_total": 92,
+  "config_uuids_total": 452,
+  "load_log": [
+   "internal:15",
+   "resources:77",
+   "main:0"
+  ],
+  "range_samples": 25,
+  "range_206": 21,
+  "range_bad": [
+   [
+    "lease_1/xxyy_xscgfcsg_1/assets/main/index.2bbd7.js",
+    200
+   ],
+   [
+    "_1/assets/resources/import/01/014e98457.5ee06.json",
+    200
+   ],
+   [
+    "se_1/xxyy_xscgfcsg_1/assets/main/config.2bbd7.json",
+    200
+   ],
+   [
+    "xxyy_xscgfcsg_1/assets/resources/config.f8c7f.json",
+    200
+   ]
+  ]
+ },
+ "gzyy_zsy_1": {
+  "listed_urls": 23,
+  "on_disk_missing": 0,
+  "bytes_on_disk": 1649385,
+  "bundles_with_config": 3,
+  "config_paths_total": 58,
+  "config_uuids_total": 444,
+  "load_log": [
+   "internal:15",
+   "resources:43",
+   "main:0"
+  ],
+  "range_samples": 23,
+  "range_206": 14,
+  "range_bad": [
+   [
+    "release_1/gzyy_zsy_1/assets/main/config.fa4e5.json",
+    200
+   ],
+   [
+    "_1/assets/resources/import/09/09d03130a.81b03.json",
+    200
+   ],
+   [
+    "y_1/assets/internal/import/05/05464a930.3c4b0.json",
+    200
+   ],
+   [
+    "elease_1/gzyy_zsy_1/assets/internal/index.52d36.js",
+    200
+   ],
+   [
+    "se_1/gzyy_zsy_1/assets/resources/config.4eac7.json",
+    200
+   ]
+  ]
+ }
+}

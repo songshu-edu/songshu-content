@@ -1,0 +1,1902 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "id": "9061567992371307321",
+  "name": "小升初核心考点通关—基础必会",
+  "type": 5,
+  "isNew": 1,
+  "duration": 0,
+  "appendixItem": {},
+  "itemDTOList": [
+   {
+    "tagId": "1396297940598822",
+    "enumCode": "47"
+   },
+   {
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "tagId": "1479283222511655",
+    "enumCode": "1479283222511719",
+    "enumName": "不带封面",
+    "tagName": "课程目录展示样式"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "2",
+    "enumName": "联通vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "4",
+    "enumName": "单独购买",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   }
+  ],
+  "childList": [
+   {
+    "id": "9061567992371307322",
+    "name": "语音知识",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307337",
+      "name": " 字母",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307322",
+      "parentName": "语音知识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307338",
+      "name": " 音素与音标",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307322",
+      "parentName": "语音知识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307339",
+      "name": " 音节",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307322",
+      "parentName": "语音知识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307340",
+      "name": " 拼读规则",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307322",
+      "parentName": "语音知识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307341",
+      "name": " 朗读规则",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307322",
+      "parentName": "语音知识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307323",
+    "name": "文化常识",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307342",
+      "name": " 文化常识类",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307323",
+      "parentName": "文化常识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307343",
+      "name": " 文化差异类",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307323",
+      "parentName": "文化常识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307344",
+      "name": " 谚语习语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307323",
+      "parentName": "文化常识",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307324",
+    "name": "名词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307345",
+      "name": " 名词的类",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307324",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307346",
+      "name": " 复数名词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307324",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307347",
+      "name": " 名词数量的表达",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307324",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307348",
+      "name": " 名词作主语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307324",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307349",
+      "name": " 名词所有格—'s与'",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307324",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307350",
+      "name": " 名词所有格—of与to",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307324",
+      "parentName": "名词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307325",
+    "name": "冠词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307351",
+      "name": " 不定冠词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307325",
+      "parentName": "冠词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307352",
+      "name": " 定冠词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307325",
+      "parentName": "冠词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307353",
+      "name": " 零冠词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307325",
+      "parentName": "冠词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307326",
+    "name": "代词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307354",
+      "name": " 人称代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307326",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307355",
+      "name": " 物主代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307326",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307356",
+      "name": " 反身代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307326",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307357",
+      "name": " 指示代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307326",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307358",
+      "name": " 不定代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307326",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307359",
+      "name": " 疑问代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307326",
+      "parentName": "代词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307327",
+    "name": "数词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307360",
+      "name": " 基数词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307327",
+      "parentName": "数词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307361",
+      "name": " 序数词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307327",
+      "parentName": "数词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307328",
+    "name": "形副词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307362",
+      "name": " 形容词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307328",
+      "parentName": "形副词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307363",
+      "name": " 副词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307328",
+      "parentName": "形副词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307364",
+      "name": " 形副词的级",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307328",
+      "parentName": "形副词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307329",
+    "name": "介词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307365",
+      "name": " 方位介词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307329",
+      "parentName": "介词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307366",
+      "name": " 时间介词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307329",
+      "parentName": "介词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307367",
+      "name": " 其他介词与介词短语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307329",
+      "parentName": "介词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307330",
+    "name": "动词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307368",
+      "name": " 实义动词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307330",
+      "parentName": "动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307369",
+      "name": " 情态动词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307330",
+      "parentName": "动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307370",
+      "name": "  助动词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307330",
+      "parentName": "动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307331",
+    "name": "一般现在时",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307371",
+      "name": "一般现在时的用法",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307331",
+      "parentName": "一般现在时",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307372",
+      "name": "一般现在时句型转换与时态辨析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307331",
+      "parentName": "一般现在时",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307332",
+    "name": "现在进行时",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307373",
+      "name": "现在进行时的用法",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307332",
+      "parentName": "现在进行时",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307374",
+      "name": "现在进行时的句型转换与时态辨析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307332",
+      "parentName": "现在进行时",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307333",
+    "name": " 一般将来时",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307375",
+      "name": "一般将来时的基本用法",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307333",
+      "parentName": " 一般将来时",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307376",
+      "name": "一般将来时的其他表达",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307333",
+      "parentName": " 一般将来时",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307334",
+    "name": " 一般过去时",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307377",
+      "name": "一般过去时的用法",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307334",
+      "parentName": " 一般过去时",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307378",
+      "name": "一般过去时的句型转换与时态辨析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307334",
+      "parentName": " 一般过去时",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307335",
+    "name": "疑问句",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307379",
+      "name": " 一般疑问句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307335",
+      "parentName": "疑问句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307380",
+      "name": " 特殊疑问句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307335",
+      "parentName": "疑问句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307381",
+      "name": " 选择疑问句 ",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307335",
+      "parentName": "疑问句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567992371307336",
+    "name": "其他句式",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567992371307321",
+    "parentName": "小升初核心考点通关—基础必会",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567992371307382",
+      "name": " There be句型",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307336",
+      "parentName": "其他句式",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567992371307383",
+      "name": " 祈使句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567992371307336",
+      "parentName": "其他句式",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   }
+  ]
+ }
+}

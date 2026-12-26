@@ -1,0 +1,775 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "id": "9061567923651811352",
+  "name": "小升初核心考点通关-压轴挑战",
+  "type": 5,
+  "isNew": 1,
+  "duration": 0,
+  "appendixItem": {},
+  "itemDTOList": [
+   {
+    "tagId": "1396297940598822",
+    "enumCode": "20"
+   },
+   {
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "tagId": "1479283222511655",
+    "enumCode": "1479283222511719",
+    "enumName": "不带封面",
+    "tagName": "课程目录展示样式"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "2",
+    "enumName": "联通vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "4",
+    "enumName": "单独购买",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   }
+  ],
+  "childList": [
+   {
+    "id": "9061567923651811353",
+    "name": "复合句",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567923651811352",
+    "parentName": "小升初核心考点通关-压轴挑战",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567923651811360",
+      "name": "定语从句 ",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811353",
+      "parentName": "复合句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811361",
+      "name": "宾语从句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811353",
+      "parentName": "复合句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811362",
+      "name": "状语从句",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811353",
+      "parentName": "复合句",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567923651811354",
+    "name": "非谓语动词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567923651811352",
+    "parentName": "小升初核心考点通关-压轴挑战",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567923651811363",
+      "name": "动词不定式与动名词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811354",
+      "parentName": "非谓语动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811364",
+      "name": "现在分词与过去分词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811354",
+      "parentName": "非谓语动词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567923651811355",
+    "name": "语法综合",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567923651811352",
+    "parentName": "小升初核心考点通关-压轴挑战",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567923651811365",
+      "name": "词法运用",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811355",
+      "parentName": "语法综合",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811366",
+      "name": "时态运用",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811355",
+      "parentName": "语法综合",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811367",
+      "name": "句法运用",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811355",
+      "parentName": "语法综合",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567923651811356",
+    "name": "阅读理解",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567923651811352",
+    "parentName": "小升初核心考点通关-压轴挑战",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567923651811369",
+      "name": "阅读文体与策略",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811356",
+      "parentName": "阅读理解",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811732",
+      "name": "细节理解与主旨大意",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811356",
+      "parentName": "阅读理解",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811733",
+      "name": "词义猜测与推理判断",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811356",
+      "parentName": "阅读理解",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567923651811357",
+    "name": "语篇填空",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567923651811352",
+    "parentName": "小升初核心考点通关-压轴挑战",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567923651811370",
+      "name": "语篇选词填空",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811357",
+      "parentName": "语篇填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811371",
+      "name": "还原短文",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811357",
+      "parentName": "语篇填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811372",
+      "name": "短文填空",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811357",
+      "parentName": "语篇填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811373",
+      "name": "完形填空",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811357",
+      "parentName": "语篇填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "9061567923651811358",
+    "name": "语用表达与答题技巧",
+    "type": 5,
+    "subType": 0,
+    "parentId": "9061567923651811352",
+    "parentName": "小升初核心考点通关-压轴挑战",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "9061567923651811374",
+      "name": "情景交际",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811358",
+      "parentName": "语用表达与答题技巧",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811375",
+      "name": "补全对话",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811358",
+      "parentName": "语用表达与答题技巧",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811376",
+      "name": "记叙文写作",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811358",
+      "parentName": "语用表达与答题技巧",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811377",
+      "name": "应用文与议论文写作",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811358",
+      "parentName": "语用表达与答题技巧",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "9061567923651811734",
+      "name": "八大题型答题技巧",
+      "type": 5,
+      "subType": 0,
+      "parentId": "9061567923651811358",
+      "parentName": "语用表达与答题技巧",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "4",
+        "enumName": "单独购买",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   }
+  ]
+ }
+}

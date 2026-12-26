@@ -1,0 +1,162 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "createTime": "2024-12-16 16:03:32",
+  "updateTime": "2026-05-20 16:27:30",
+  "createName": "贾晓婉",
+  "updateName": "李 娟",
+  "id": "xxyy_dcsjmsdx_1",
+  "name": "名师导学-AI单词速记",
+  "type": 5,
+  "subType": 11,
+  "itemOrder": 1,
+  "status": 1,
+  "level": 1,
+  "parentId": "0",
+  "note": "",
+  "tagValues": [
+   "grade-0001",
+   "grade-0003",
+   "volume-0001",
+   "grade-0002",
+   "volume-0002",
+   "grade-0005",
+   "grade-0004",
+   "section-0001",
+   "subject-0003",
+   "grade-0006",
+   "volume-0000",
+   "obj-1361504083378310",
+   "obj-1361504083378278"
+  ],
+  "esjobFlag": 0,
+  "auditStatus": 0,
+  "refType": 0,
+  "templateId": "1545416921317101a",
+  "appendixItem": {
+   "safeArea": "0",
+   "fullScreenLoad": "0",
+   "nest": "0",
+   "mobileUrl": "/h5_release_1/yy_dcsj_zd_1/teacherGuide?appCode=xxyy_dcsjmsdx_1",
+   "openWithVideo": "0",
+   "landscape": "0",
+   "returnBtn": "0"
+  },
+  "dependWay": 0,
+  "freeNumber": 3,
+  "materialTags": "",
+  "subTypeName": "书",
+  "tags": [
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0001",
+    "enumName": "一年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0002",
+    "enumName": "二年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0003",
+    "enumName": "三年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0004",
+    "enumName": "四年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0005",
+    "enumName": "五年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0006",
+    "enumName": "六年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378278",
+    "enumName": "学生",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378310",
+    "enumName": "家长",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "section",
+    "enumCode": "0001",
+    "enumName": "小学",
+    "tagName": "学段"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "subject",
+    "enumCode": "0003",
+    "enumName": "英语",
+    "tagName": "科目"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0000",
+    "enumName": "全一册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0001",
+    "enumName": "上册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "xxyy_dcsjmsdx_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0002",
+    "enumName": "下册",
+    "tagName": "册次"
+   }
+  ],
+  "smallMediaFile": {
+   "fileCode": "1734932145190",
+   "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241223/1734932145190.png"
+  },
+  "isNew": 1
+ }
+}

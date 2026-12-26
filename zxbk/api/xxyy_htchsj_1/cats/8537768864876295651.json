@@ -1,0 +1,993 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "id": "8537768864876295651",
+  "name": "速记小学必备1500词",
+  "type": 5,
+  "isNew": 1,
+  "duration": 0,
+  "posterUrl": "/qgoss/sysres/nrms/nrms/20240801/1722499631267.png",
+  "appendixItem": {},
+  "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20240801/1722499631267.png",
+  "itemDTOList": [
+   {
+    "tagId": "1396297940598822",
+    "enumCode": "30"
+   },
+   {
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "tagId": "1479283222511655",
+    "enumCode": "1479283222511719",
+    "enumName": "不带封面",
+    "tagName": "课程目录展示样式"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "4",
+    "enumName": "单独购买",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   }
+  ],
+  "childList": [
+   {
+    "id": "8537768864876295652",
+    "name": "Unit 1 高频词1",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295653",
+    "name": "Unit 2 高频词2",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295654",
+    "name": "Unit 3 高频词3",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295655",
+    "name": "Unit 4 高频词4",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295656",
+    "name": "Unit 5 高频词5",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295657",
+    "name": "Unit 6 个人情况",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295658",
+    "name": "Unit 7 家庭生活",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295659",
+    "name": "Unit 8 学校生活",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295660",
+    "name": "Unit 9 朋友",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295661",
+    "name": "Unit 10 颜色和风光",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295662",
+    "name": "Unit 11 数字和时间",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295663",
+    "name": "Unit 12 天气和季节",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295664",
+    "name": "Unit 13 身体部分和感觉知觉",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295665",
+    "name": "Unit 14 饮食",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295666",
+    "name": "Unit 15 动植物",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295667",
+    "name": "Unit 16 职业和场所",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295668",
+    "name": "Unit 17 购物",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295669",
+    "name": "Unit 18 服装",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295670",
+    "name": "Unit 19 地名和交通工具",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295671",
+    "name": "Unit 20 位置和周围事物",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295672",
+    "name": "Unit 21 节假日",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295673",
+    "name": "Unit 22 日常生活",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295674",
+    "name": "Unit 23 文体活动",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295675",
+    "name": "Unit 24 健康和习惯",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "8537768864876295676",
+    "name": "Unit 25 社会发展及其他",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "9061567923651811235",
+    "name": "Unit 26 社交与娱乐",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "9061567923651811236",
+    "name": "Unit 27 时间与计量单位",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "9061567923651811237",
+    "name": "Unit 28 数字与科技",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "9061567923651811238",
+    "name": "Unit 29 世界与环境",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   },
+   {
+    "id": "9061567923651811239",
+    "name": "Unit 30 情绪情感与表达",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876295651",
+    "parentName": "速记小学必备1500词",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [
+     {
+      "tagId": "v",
+      "enumCode": "3",
+      "enumName": "优教vip",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "4",
+      "enumName": "单独购买",
+      "tagName": "vip名称"
+     },
+     {
+      "tagId": "v",
+      "enumCode": "5",
+      "enumName": "学科vip",
+      "tagName": "vip名称"
+     }
+    ],
+    "childList": []
+   }
+  ]
+ }
+}

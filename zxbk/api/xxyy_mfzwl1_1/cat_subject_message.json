@@ -1,0 +1,198 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "createTime": "2025-10-22 14:55:11",
+  "updateTime": "2026-05-20 16:14:48",
+  "createName": "黄陈丽",
+  "updateName": "李 娟",
+  "id": "xxyy_mfzwl1_1",
+  "name": "巧写高分作文",
+  "type": 5,
+  "subType": 11,
+  "itemOrder": 1,
+  "status": 1,
+  "level": 1,
+  "parentId": "0",
+  "note": "",
+  "tagValues": [
+   "grade-0001",
+   "grade-0003",
+   "volume-0001",
+   "grade-0002",
+   "volume-0002",
+   "grade-0005",
+   "grade-0004",
+   "section-0001",
+   "subject-0003",
+   "grade-0006",
+   "volume-0000",
+   "v-2",
+   "obj-1361504083378310",
+   "obj-1361504083378278",
+   "v-3",
+   "6105606009628417-6104265979807573",
+   "v-5"
+  ],
+  "esjobFlag": 0,
+  "auditStatus": 0,
+  "refType": 0,
+  "templateId": "1545416921317101a",
+  "appendixItem": {
+   "safeArea": "0",
+   "fullScreenLoad": "0",
+   "nest": "0",
+   "mobileUrl": "/h5_release_1/yy_xgnyy/?appId=xxyy_mfzwl1_1&isTiled=true",
+   "openWithVideo": "0",
+   "landscape": "0",
+   "returnBtn": "0"
+  },
+  "dependWay": 0,
+  "freeNumber": 3,
+  "materialTags": "",
+  "subTypeName": "书",
+  "tags": [
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "6105606009628417",
+    "enumCode": "6104265979807573",
+    "enumName": "语法",
+    "tagName": "学科知识与技能标签"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0001",
+    "enumName": "一年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0002",
+    "enumName": "二年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0003",
+    "enumName": "三年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0004",
+    "enumName": "四年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0005",
+    "enumName": "五年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0006",
+    "enumName": "六年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378278",
+    "enumName": "学生",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378310",
+    "enumName": "家长",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "section",
+    "enumCode": "0001",
+    "enumName": "小学",
+    "tagName": "学段"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "subject",
+    "enumCode": "0003",
+    "enumName": "英语",
+    "tagName": "科目"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "2",
+    "enumName": "联通vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0000",
+    "enumName": "全一册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0001",
+    "enumName": "上册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "xxyy_mfzwl1_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0002",
+    "enumName": "下册",
+    "tagName": "册次"
+   }
+  ],
+  "smallMediaFile": {
+   "fileCode": "1763086635114",
+   "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20251114/1763086635114.png"
+  },
+  "isNew": 1
+ }
+}

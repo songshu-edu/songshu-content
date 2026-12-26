@@ -1,0 +1,218 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "createTime": "2022-03-18 13:12:03",
+  "updateTime": "2026-12-25 11:31:02",
+  "createName": "吉松歌",
+  "updateName": "贾晓婉",
+  "id": "xxyy_yinbiao_1",
+  "name": "国际音标",
+  "type": 5,
+  "subType": 11,
+  "itemOrder": 748,
+  "status": 1,
+  "level": 1,
+  "parentId": "0",
+  "note": "3步学透国际音标，串记必考800词",
+  "tagValues": [
+   "grade-0001",
+   "grade-0003",
+   "volume-0001",
+   "6105606009628417-6105606009628420",
+   "grade-0002",
+   "volume-0002",
+   "grade-0005",
+   "grade-0004",
+   "section-0001",
+   "stuappspecialist-1472079085961250",
+   "subject-0003",
+   "grade-0006",
+   "recommend-1",
+   "obj-1361504083378310",
+   "obj-1361504083378278",
+   "v-4",
+   "v-3",
+   "v-5"
+  ],
+  "esjobFlag": 0,
+  "auditStatus": 0,
+  "refType": 0,
+  "templateId": "1545416921317101a",
+  "appendixItem": {
+   "generalParam": "landscapePad=1",
+   "safeArea": "0",
+   "fullScreenLoad": "0",
+   "nest": "0",
+   "mobileUrl": "/h5_release_1/xxyy_yinbiao_1/",
+   "openWithVideo": "0",
+   "landscape": "0",
+   "returnBtn": "0"
+  },
+  "dependWay": 0,
+  "freeNumber": 3,
+  "scoreLevel": 0,
+  "materialTags": "",
+  "subTypeName": "书",
+  "tags": [
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "6105606009628417",
+    "enumCode": "6105606009628420",
+    "enumName": "语音",
+    "tagName": "学科知识与技能标签"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0001",
+    "enumName": "一年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0002",
+    "enumName": "二年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0003",
+    "enumName": "三年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0004",
+    "enumName": "四年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0005",
+    "enumName": "五年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0006",
+    "enumName": "六年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378278",
+    "enumName": "学生",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378310",
+    "enumName": "家长",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "recommend",
+    "enumCode": "1",
+    "enumName": "是",
+    "tagName": "家辅课程是否推荐至首页"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "section",
+    "enumCode": "0001",
+    "enumName": "小学",
+    "tagName": "学段"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "stuappspecialist",
+    "enumCode": "1472079085961250",
+    "enumName": "音标能手",
+    "tagName": "【初始化】家辅版学科专项分类"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "subject",
+    "enumCode": "0003",
+    "enumName": "英语",
+    "tagName": "科目"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "4",
+    "enumName": "单独购买",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0001",
+    "enumName": "上册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "xxyy_yinbiao_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0002",
+    "enumName": "下册",
+    "tagName": "册次"
+   }
+  ],
+  "mediaFile": {
+   "fileCode": "1692254981804",
+   "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20230817/1692254981804.png"
+  },
+  "fileUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20230817/1692254981804.png",
+  "smallMediaFile": {
+   "fileCode": "1692254956860",
+   "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20230817/1692254956860.png"
+  },
+  "appMiddleMediaFile": {
+   "fileCode": "1647830197701",
+   "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20220321/1647830197701.png"
+  },
+  "isNew": 1
+ }
+}

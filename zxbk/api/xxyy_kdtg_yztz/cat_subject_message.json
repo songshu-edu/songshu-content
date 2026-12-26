@@ -1,0 +1,206 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "createTime": "2024-10-31 13:43:07",
+  "updateTime": "2026-11-19 16:26:42",
+  "createName": "吉松歌",
+  "updateName": "李娟",
+  "id": "xxyy_kdtg_yztz",
+  "name": "小升初核心考点通关-压轴挑战",
+  "type": 5,
+  "subType": 11,
+  "itemOrder": 1,
+  "status": 1,
+  "level": 1,
+  "parentId": "0",
+  "note": "每周2小时，10周攻克小升初压轴20个考点，挑战顶级名校",
+  "tagValues": [
+   "1437964718571553-1437964718571585",
+   "grade-0001",
+   "grade-0003",
+   "volume-0001",
+   "grade-0002",
+   "volume-0002",
+   "grade-0005",
+   "grade-0004",
+   "section-0001",
+   "subject-0003",
+   "grade-0006",
+   "obj-1361504083378310",
+   "obj-1361504083378278",
+   "v-3",
+   "v-5"
+  ],
+  "esjobFlag": 0,
+  "auditStatus": 0,
+  "refType": 0,
+  "templateId": "1545416921317101a",
+  "appendixItem": {
+   "safeArea": "0",
+   "fullScreenLoad": "0",
+   "nest": "0",
+   "mobileUrl": "/h5_release_1/tqmsui_english_grammar?action=xxyy_kdtg_yztz",
+   "openWithVideo": "0",
+   "landscape": "0",
+   "returnBtn": "0"
+  },
+  "dependWay": 0,
+  "freeNumber": 3,
+  "scoreLevel": 2,
+  "subTypeName": "书",
+  "tags": [
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0001",
+    "enumName": "一年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0002",
+    "enumName": "二年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0003",
+    "enumName": "三年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0004",
+    "enumName": "四年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0005",
+    "enumName": "五年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0006",
+    "enumName": "六年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378278",
+    "enumName": "学生",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378310",
+    "enumName": "家长",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "section",
+    "enumCode": "0001",
+    "enumName": "小学",
+    "tagName": "学段"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "subject",
+    "enumCode": "0003",
+    "enumName": "英语",
+    "tagName": "科目"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0001",
+    "enumName": "上册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "xxyy_kdtg_yztz",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0002",
+    "enumName": "下册",
+    "tagName": "册次"
+   }
+  ],
+  "descriptionMediaFiles": [
+   {
+    "fileCode": "1735614053296",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241231/1735614053296.jpg"
+   },
+   {
+    "fileCode": "1735614057618",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241231/1735614057618.jpg"
+   },
+   {
+    "fileCode": "1735614062924",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241231/1735614062924.jpg"
+   },
+   {
+    "fileCode": "1735614067096",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241231/1735614067096.jpg"
+   },
+   {
+    "fileCode": "1735614071001",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241231/1735614071001.jpg"
+   },
+   {
+    "fileCode": "1735614075159",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241231/1735614075159.jpg"
+   }
+  ],
+  "smallMediaFile": {
+   "fileCode": "1735614088363",
+   "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241231/1735614088363.png"
+  },
+  "isNew": 1
+ }
+}

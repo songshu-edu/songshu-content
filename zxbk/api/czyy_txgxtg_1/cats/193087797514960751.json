@@ -1,0 +1,1291 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "id": "193087797514960751",
+  "name": "题型高效通关",
+  "type": 5,
+  "isNew": 1,
+  "duration": 0,
+  "posterUrl": "/qgoss/sysres/nrms/nrms/20250326/1742955631522.png",
+  "appendixItem": {},
+  "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20250326/1742955631522.png",
+  "itemDTOList": [
+   {
+    "tagId": "1396297940598822",
+    "enumCode": "5"
+   },
+   {
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "tagId": "1479283222511655",
+    "enumCode": "1479283222511719",
+    "enumName": "不带封面",
+    "tagName": "课程目录展示样式"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "2",
+    "enumName": "联通vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   }
+  ],
+  "childList": [
+   {
+    "id": "193087797514960752",
+    "name": "阅读理解",
+    "type": 5,
+    "subType": 0,
+    "parentId": "193087797514960751",
+    "parentName": "题型高效通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "193087797514960757",
+      "name": "选择型阅读理解",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960752",
+      "parentName": "阅读理解",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": [
+       {
+        "id": "193087797514960759",
+        "name": "考情分析",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960757",
+        "parentName": "选择型阅读理解",
+        "isNew": 1,
+        "duration": 0,
+        "note": "高效学_学",
+        "itemDTOList": [
+         {
+          "tagId": "v",
+          "enumCode": "2",
+          "enumName": "联通vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "3",
+          "enumName": "优教vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "5",
+          "enumName": "学科vip",
+          "tagName": "vip名称"
+         }
+        ],
+        "childList": []
+       },
+       {
+        "id": "193087797514960760",
+        "name": "方法突破",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960757",
+        "parentName": "选择型阅读理解",
+        "isNew": 1,
+        "duration": 0,
+        "note": "高效学_学",
+        "itemDTOList": [
+         {
+          "tagId": "v",
+          "enumCode": "2",
+          "enumName": "联通vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "3",
+          "enumName": "优教vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "5",
+          "enumName": "学科vip",
+          "tagName": "vip名称"
+         }
+        ],
+        "childList": []
+       },
+       {
+        "id": "193087797514960761",
+        "name": "河南真题精选",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960757",
+        "parentName": "选择型阅读理解",
+        "isNew": 1,
+        "duration": 0,
+        "note": "巩固练_练",
+        "itemDTOList": [
+         {
+          "tagId": "v",
+          "enumCode": "2",
+          "enumName": "联通vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "3",
+          "enumName": "优教vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "5",
+          "enumName": "学科vip",
+          "tagName": "vip名称"
+         }
+        ],
+        "childList": []
+       },
+       {
+        "id": "193087797514960762",
+        "name": "中考题型突破",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960757",
+        "parentName": "选择型阅读理解",
+        "isNew": 1,
+        "duration": 0,
+        "note": "巩固练_分考点",
+        "itemDTOList": [],
+        "childList": [
+         {
+          "id": "1558455461371905546",
+          "name": "河南中考阅读理解专项训练—应用文（1）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455461371905547",
+          "name": "河南中考阅读理解专项训练—应用文（2）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455461371905548",
+          "name": "河南中考阅读理解专项训练—应用文（3）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292715177",
+          "name": "河南中考阅读理解专项训练—应用文（4）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292715178",
+          "name": "河南中考阅读理解专项训练—应用文（5）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455461371908926",
+          "name": "河南中考阅读理解专项训练—记叙文（1）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455461371908927",
+          "name": "河南中考阅读理解专项训练—记叙文（2）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455461371908928",
+          "name": "河南中考阅读理解专项训练—记叙文（3）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455461371908929",
+          "name": "河南中考阅读理解专项训练—记叙文（4）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292719528",
+          "name": "河南中考阅读理解专项训练—说明文（1）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292719529",
+          "name": "河南中考阅读理解专项训练—说明文（2）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292719530",
+          "name": "河南中考阅读理解专项训练—说明文（3）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292719531",
+          "name": "河南中考阅读理解专项训练—说明文（4）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960762",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "193087797514960758",
+      "name": "任务型阅读理解",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960752",
+      "parentName": "阅读理解",
+      "isNew": 1,
+      "duration": 0,
+      "note": "",
+      "itemDTOList": [],
+      "childList": [
+       {
+        "id": "193087797514960763",
+        "name": "考情分析",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960758",
+        "parentName": "任务型阅读理解",
+        "isNew": 1,
+        "duration": 0,
+        "note": "高效学_学",
+        "itemDTOList": [
+         {
+          "tagId": "v",
+          "enumCode": "2",
+          "enumName": "联通vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "3",
+          "enumName": "优教vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "5",
+          "enumName": "学科vip",
+          "tagName": "vip名称"
+         }
+        ],
+        "childList": []
+       },
+       {
+        "id": "193087797514960764",
+        "name": "方法突破",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960758",
+        "parentName": "任务型阅读理解",
+        "isNew": 1,
+        "duration": 0,
+        "note": "高效学_学",
+        "itemDTOList": [
+         {
+          "tagId": "v",
+          "enumCode": "2",
+          "enumName": "联通vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "3",
+          "enumName": "优教vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "5",
+          "enumName": "学科vip",
+          "tagName": "vip名称"
+         }
+        ],
+        "childList": []
+       },
+       {
+        "id": "193087797514960765",
+        "name": "河南真题精选",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960758",
+        "parentName": "任务型阅读理解",
+        "isNew": 1,
+        "duration": 0,
+        "note": "巩固练_练",
+        "itemDTOList": [
+         {
+          "tagId": "v",
+          "enumCode": "2",
+          "enumName": "联通vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "3",
+          "enumName": "优教vip",
+          "tagName": "vip名称"
+         },
+         {
+          "tagId": "v",
+          "enumCode": "5",
+          "enumName": "学科vip",
+          "tagName": "vip名称"
+         }
+        ],
+        "childList": []
+       },
+       {
+        "id": "193087797514960766",
+        "name": "中考题型突破",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960758",
+        "parentName": "任务型阅读理解",
+        "isNew": 1,
+        "duration": 0,
+        "note": "巩固练_分考点",
+        "itemDTOList": [],
+        "childList": [
+         {
+          "id": "1558455358292719597",
+          "name": "河南中考阅读理解专项训练—任务型阅读（1）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960766",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292719598",
+          "name": "河南中考阅读理解专项训练—任务型阅读（2）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960766",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "练",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292720261",
+          "name": "河南中考阅读理解专项训练—任务型阅读（3）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960766",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "",
+          "itemDTOList": [],
+          "childList": []
+         },
+         {
+          "id": "1558455358292720262",
+          "name": "河南中考阅读理解专项训练—任务型阅读（4）",
+          "type": 5,
+          "subType": 0,
+          "parentId": "193087797514960766",
+          "parentName": "中考题型突破",
+          "isNew": 1,
+          "duration": 0,
+          "note": "",
+          "itemDTOList": [],
+          "childList": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "193087797514960753",
+    "name": "完形填空",
+    "type": 5,
+    "subType": 0,
+    "parentId": "193087797514960751",
+    "parentName": "题型高效通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "193087797514960767",
+      "name": "考情分析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960753",
+      "parentName": "完形填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "高效学_学",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960768",
+      "name": "方法突破",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960753",
+      "parentName": "完形填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "高效学_学",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960769",
+      "name": "河南真题精选",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960753",
+      "parentName": "完形填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "巩固练_练",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960770",
+      "name": "中考题型突破",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960753",
+      "parentName": "完形填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "巩固练_分考点",
+      "itemDTOList": [],
+      "childList": [
+       {
+        "id": "1558455358292719869",
+        "name": "河南中考完形填空专项训练（1）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960770",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719870",
+        "name": "河南中考完形填空专项训练（2）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960770",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719871",
+        "name": "河南中考完形填空专项训练（3）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960770",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719872",
+        "name": "河南中考完形填空专项训练（4）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960770",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "193087797514960754",
+    "name": "语篇填空",
+    "type": 5,
+    "subType": 0,
+    "parentId": "193087797514960751",
+    "parentName": "题型高效通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "193087797514960771",
+      "name": "考情分析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960754",
+      "parentName": "语篇填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "高效学_学",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960772",
+      "name": "方法突破",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960754",
+      "parentName": "语篇填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "高效学_学",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960773",
+      "name": "河南真题精选",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960754",
+      "parentName": "语篇填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "巩固练_练",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960774",
+      "name": "中考题型突破",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960754",
+      "parentName": "语篇填空",
+      "isNew": 1,
+      "duration": 0,
+      "note": "巩固练_分考点",
+      "itemDTOList": [],
+      "childList": [
+       {
+        "id": "1558455358292719879",
+        "name": "河南中考选词填空专项训练（1）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960774",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719880",
+        "name": "河南中考选词填空专项训练（2）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960774",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719881",
+        "name": "河南中考选词填空专项训练（3）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960774",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719882",
+        "name": "河南中考选词填空专项训练（4）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960774",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719883",
+        "name": "河南中考语篇盲填专项训练（1）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960774",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719884",
+        "name": "河南中考语篇盲填专项训练（2）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960774",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455461371911958",
+        "name": "河南中考语篇盲填专项训练（3）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960774",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455461371911959",
+        "name": "河南中考语篇盲填专项训练（4）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960774",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "193087797514960755",
+    "name": "补全对话",
+    "type": 5,
+    "subType": 0,
+    "parentId": "193087797514960751",
+    "parentName": "题型高效通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "193087797514960775",
+      "name": "考情分析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960755",
+      "parentName": "补全对话",
+      "isNew": 1,
+      "duration": 0,
+      "note": "高效学_学",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960776",
+      "name": "方法突破",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960755",
+      "parentName": "补全对话",
+      "isNew": 1,
+      "duration": 0,
+      "note": "高效学_学",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960777",
+      "name": "河南真题精选",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960755",
+      "parentName": "补全对话",
+      "isNew": 1,
+      "duration": 0,
+      "note": "巩固练_练",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960778",
+      "name": "中考题型突破",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960755",
+      "parentName": "补全对话",
+      "isNew": 1,
+      "duration": 0,
+      "note": "巩固练_分考点",
+      "itemDTOList": [],
+      "childList": [
+       {
+        "id": "1558455461371911933",
+        "name": "河南中考补全对话专项训练（1）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960778",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455461371911934",
+        "name": "河南中考补全对话专项训练（2）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960778",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455461371911960",
+        "name": "河南中考补全对话专项训练（3）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960778",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455461371911961",
+        "name": "河南中考补全对话专项训练（4）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960778",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "193087797514960756",
+    "name": "书面表达",
+    "type": 5,
+    "subType": 0,
+    "parentId": "193087797514960751",
+    "parentName": "题型高效通关",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "193087797514960779",
+      "name": "考情分析",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960756",
+      "parentName": "书面表达",
+      "isNew": 1,
+      "duration": 0,
+      "note": "高效学_学",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960780",
+      "name": "方法突破",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960756",
+      "parentName": "书面表达",
+      "isNew": 1,
+      "duration": 0,
+      "note": "高效学_学",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960781",
+      "name": "河南真题精选",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960756",
+      "parentName": "书面表达",
+      "isNew": 1,
+      "duration": 0,
+      "note": "巩固练_练",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "2",
+        "enumName": "联通vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "193087797514960782",
+      "name": "中考题型突破",
+      "type": 5,
+      "subType": 0,
+      "parentId": "193087797514960756",
+      "parentName": "书面表达",
+      "isNew": 1,
+      "duration": 0,
+      "note": "巩固练_分考点",
+      "itemDTOList": [],
+      "childList": [
+       {
+        "id": "1558455358292719969",
+        "name": "河南中考书面表达专项训练（1）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960782",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455358292719970",
+        "name": "河南中考书面表达专项训练（2）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960782",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455461371911962",
+        "name": "河南中考书面表达专项训练（3）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960782",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       },
+       {
+        "id": "1558455461371911963",
+        "name": "河南中考书面表达专项训练（4）",
+        "type": 5,
+        "subType": 0,
+        "parentId": "193087797514960782",
+        "parentName": "中考题型突破",
+        "isNew": 1,
+        "duration": 0,
+        "note": "练",
+        "itemDTOList": [],
+        "childList": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

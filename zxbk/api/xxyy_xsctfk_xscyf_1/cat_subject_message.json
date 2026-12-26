@@ -1,0 +1,216 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "createTime": "2023-12-14 15:53:26",
+  "updateTime": "2026-11-19 16:26:42",
+  "createName": "吉松歌",
+  "updateName": "李娟",
+  "id": "xxyy_xsctfk_xscyf_1",
+  "name": "小升初语法",
+  "type": 5,
+  "subType": 11,
+  "itemOrder": 1,
+  "status": 1,
+  "level": 1,
+  "parentId": "0",
+  "note": "导图理框架，口诀记考点，语法点举一反三，能力提升至8年级\n",
+  "tagValues": [
+   "1437964718571553-1437964718571585",
+   "1396297940598822-67",
+   "grade-0001",
+   "grade-0003",
+   "volume-0001",
+   "grade-0002",
+   "volume-0002",
+   "grade-0005",
+   "grade-0004",
+   "section-0001",
+   "subject-0003",
+   "grade-0006",
+   "obj-1361504083378310",
+   "obj-1361504083378278",
+   "v-4",
+   "xtfl-8306218244416970899",
+   "v-3",
+   "6105606009628417-6104265979807573",
+   "v-5"
+  ],
+  "esjobFlag": 0,
+  "auditStatus": 0,
+  "refType": 0,
+  "templateId": "1545416921317101a",
+  "appendixItem": {
+   "safeArea": "0",
+   "fullScreenLoad": "0",
+   "nest": "0",
+   "mobileUrl": "/h5_release_1/xxyy_xsctfk_xscyf_1/",
+   "openWithVideo": "0",
+   "landscape": "0",
+   "returnBtn": "0"
+  },
+  "dependWay": 0,
+  "freeNumber": 3,
+  "scoreLevel": 3,
+  "materialTags": "",
+  "subTypeName": "书",
+  "tags": [
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "1396297940598822",
+    "enumCode": "67",
+    "enumName": "67"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "6105606009628417",
+    "enumCode": "6104265979807573",
+    "enumName": "语法",
+    "tagName": "学科知识与技能标签"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0001",
+    "enumName": "一年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0002",
+    "enumName": "二年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0003",
+    "enumName": "三年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0004",
+    "enumName": "四年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0005",
+    "enumName": "五年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0006",
+    "enumName": "六年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378278",
+    "enumName": "学生",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378310",
+    "enumName": "家长",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "section",
+    "enumCode": "0001",
+    "enumName": "小学",
+    "tagName": "学段"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "subject",
+    "enumCode": "0003",
+    "enumName": "英语",
+    "tagName": "科目"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "4",
+    "enumName": "单独购买",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0001",
+    "enumName": "上册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0002",
+    "enumName": "下册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "xxyy_xsctfk_xscyf_1",
+    "itemType": 1,
+    "tagId": "xtfl",
+    "enumCode": "8306218244416970899",
+    "enumName": "小升初英语系统课",
+    "tagName": "家辅系列分类"
+   }
+  ],
+  "smallMediaFile": {
+   "fileCode": "1707009047483",
+   "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20240204/1707009047483.png"
+  },
+  "isNew": 1
+ }
+}

@@ -1,0 +1,750 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "id": "8537768864876296931",
+  "name": "小升初高分词汇闪过",
+  "type": 5,
+  "isNew": 1,
+  "duration": 0,
+  "appendixItem": {},
+  "itemDTOList": [
+   {
+    "tagId": "1396297940598822",
+    "enumCode": "28"
+   },
+   {
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "tagId": "1479283222511655",
+    "enumCode": "1479283222511719",
+    "enumName": "不带封面",
+    "tagName": "课程目录展示样式"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "3",
+    "enumName": "优教vip",
+    "tagName": "vip名称"
+   },
+   {
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   }
+  ],
+  "childList": [
+   {
+    "id": "8537768864876296932",
+    "name": "高频考词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876296931",
+    "parentName": "小升初高分词汇闪过",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "8537768864876296936",
+      "name": "名词(1)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共26词",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296937",
+      "name": "名词(2)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共26词",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296938",
+      "name": "名词(3)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共26词",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296939",
+      "name": "名词(4)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共25词",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296940",
+      "name": "名词(5)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共26词",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296941",
+      "name": "动词(1)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共29词",
+      "itemDTOList": [],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296942",
+      "name": "动词(2)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共22词",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296943",
+      "name": "形容词(1)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共22词",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296944",
+      "name": "形容词(2)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共22词",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296945",
+      "name": "其他类",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296932",
+      "parentName": "高频考词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共23词",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "8537768864876296933",
+    "name": "易混淆词",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876296931",
+    "parentName": "小升初高分词汇闪过",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "8537768864876296946",
+      "name": "易混动词(1)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296933",
+      "parentName": "易混淆词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共5组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296947",
+      "name": "易混动词(2)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296933",
+      "parentName": "易混淆词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共5组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296948",
+      "name": "易混名词代词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296933",
+      "parentName": "易混淆词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共3组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296949",
+      "name": "易混形副词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296933",
+      "parentName": "易混淆词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共6组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296950",
+      "name": "易混介词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296933",
+      "parentName": "易混淆词",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共6组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "8537768864876296934",
+    "name": "重点短语",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876296931",
+    "parentName": "小升初高分词汇闪过",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "8537768864876296951",
+      "name": "动介短语(1)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共4组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296952",
+      "name": "动介短语(2)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共5组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296953",
+      "name": "动介短语(3)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共4组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296954",
+      "name": "动词不定式短语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共5组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296955",
+      "name": "动名词短语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共4组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296956",
+      "name": "特殊非谓语动词短语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共3组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296957",
+      "name": "名词短语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共5组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296958",
+      "name": "形介短语(1)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共3组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296959",
+      "name": "形介短语(2)",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共3组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296960",
+      "name": "其他短语",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296934",
+      "parentName": "重点短语",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共4组",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   },
+   {
+    "id": "8537768864876296935",
+    "name": "核心句型",
+    "type": 5,
+    "subType": 0,
+    "parentId": "8537768864876296931",
+    "parentName": "小升初高分词汇闪过",
+    "isNew": 1,
+    "duration": 0,
+    "note": "",
+    "itemDTOList": [],
+    "childList": [
+     {
+      "id": "8537768864876296961",
+      "name": "时态与语态",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296935",
+      "parentName": "核心句型",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共9句",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296962",
+      "name": "形式主语与连接词",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296935",
+      "parentName": "核心句型",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共10句",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     },
+     {
+      "id": "8537768864876296963",
+      "name": "其他句式",
+      "type": 5,
+      "subType": 0,
+      "parentId": "8537768864876296935",
+      "parentName": "核心句型",
+      "isNew": 1,
+      "duration": 0,
+      "note": "共9句",
+      "itemDTOList": [
+       {
+        "tagId": "v",
+        "enumCode": "3",
+        "enumName": "优教vip",
+        "tagName": "vip名称"
+       },
+       {
+        "tagId": "v",
+        "enumCode": "5",
+        "enumName": "学科vip",
+        "tagName": "vip名称"
+       }
+      ],
+      "childList": []
+     }
+    ]
+   }
+  ]
+ }
+}

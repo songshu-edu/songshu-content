@@ -1,0 +1,137 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "id": "59663607672539895",
+  "name": "小学名师导学",
+  "type": 5,
+  "isNew": 1,
+  "duration": 0,
+  "appendixItem": {},
+  "itemDTOList": [
+   {
+    "tagId": "1396297940598822",
+    "enumCode": "7"
+   },
+   {
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "tagId": "1479283222511655",
+    "enumCode": "1479283222511719",
+    "enumName": "不带封面",
+    "tagName": "课程目录展示样式"
+   }
+  ],
+  "childList": [
+   {
+    "id": "59663607672539896",
+    "name": "每课预习",
+    "type": 5,
+    "subType": 0,
+    "parentId": "59663607672539895",
+    "parentName": "小学名师导学",
+    "isNew": 1,
+    "duration": 0,
+    "posterUrl": "/qgoss/sysres/nrms/nrms/20250108/1736320666587.png",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20250108/1736320666587.png",
+    "note": "揭秘学霸5步高效预习法",
+    "itemDTOList": [],
+    "childList": []
+   },
+   {
+    "id": "59663607672539897",
+    "name": "每课复习",
+    "type": 5,
+    "subType": 0,
+    "parentId": "59663607672539895",
+    "parentName": "小学名师导学",
+    "isNew": 1,
+    "duration": 0,
+    "posterUrl": "/qgoss/sysres/nrms/nrms/20250108/1736321316793.png",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20250108/1736321316793.png",
+    "note": "复习2步走，写作业更快，正确率更高",
+    "itemDTOList": [],
+    "childList": []
+   },
+   {
+    "id": "59663607672539898",
+    "name": "每日抗遗忘",
+    "type": 5,
+    "subType": 0,
+    "parentId": "59663607672539895",
+    "parentName": "小学名师导学",
+    "isNew": 1,
+    "duration": 0,
+    "posterUrl": "/qgoss/sysres/nrms/nrms/20250108/1736321334366.png",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20250108/1736321334366.png",
+    "note": "早晚听，单词刻进脑子里",
+    "itemDTOList": [],
+    "childList": []
+   },
+   {
+    "id": "59663607672539899",
+    "name": "周末复习",
+    "type": 5,
+    "subType": 0,
+    "parentId": "59663607672539895",
+    "parentName": "小学名师导学",
+    "isNew": 1,
+    "duration": 0,
+    "posterUrl": "/qgoss/sysres/nrms/nrms/20250108/1736321354169.png",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20250108/1736321354169.png",
+    "note": "3轮间隔复习法，过有质量的周末",
+    "itemDTOList": [],
+    "childList": []
+   },
+   {
+    "id": "59663607672539900",
+    "name": "单元/期中/期末复习",
+    "type": 5,
+    "subType": 0,
+    "parentId": "59663607672539895",
+    "parentName": "小学名师导学",
+    "isNew": 1,
+    "duration": 0,
+    "posterUrl": "/qgoss/sysres/nrms/nrms/20250108/1736321373636.png",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20250108/1736321373636.png",
+    "note": "别瞎复习，提成绩，只需2步",
+    "itemDTOList": [],
+    "childList": []
+   },
+   {
+    "id": "59663607672539901",
+    "name": "单词PK",
+    "type": 5,
+    "subType": 0,
+    "parentId": "59663607672539895",
+    "parentName": "小学名师导学",
+    "isNew": 1,
+    "duration": 0,
+    "posterUrl": "/qgoss/sysres/nrms/nrms/20250108/1736321465601.png",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20250108/1736321465601.png",
+    "note": "竞技场，唤醒你的学霸之魂",
+    "itemDTOList": [],
+    "childList": []
+   },
+   {
+    "id": "59663607672539902",
+    "name": "寒暑假 预复习",
+    "type": 5,
+    "subType": 0,
+    "parentId": "59663607672539895",
+    "parentName": "小学名师导学",
+    "isNew": 1,
+    "duration": 0,
+    "posterUrl": "/qgoss/sysres/nrms/nrms/20250108/1736321474753.png",
+    "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20250108/1736321474753.png",
+    "note": "期末成绩不理想，假期如何逆袭？",
+    "itemDTOList": [],
+    "childList": []
+   }
+  ]
+ }
+}

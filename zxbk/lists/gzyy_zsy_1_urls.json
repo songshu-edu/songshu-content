@@ -1,0 +1,48 @@
+{
+ "app": "gzyy_zsy_1",
+ "page": "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/",
+ "bundles_declared": [
+  "internal",
+  "resources",
+  "main"
+ ],
+ "load_log": [
+  "internal:15",
+  "resources:43",
+  "main:0"
+ ],
+ "count": 23,
+ "other_assets": [
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/cocos2d-js-min.3a265.js",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/src/assets/Script/Common/Lib/Plugin/AntiAlias/AntiAlias.09196.js",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/src/settings.d9791.js",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/static/config.js",
+  "https://l1rss.czbanbantong.com/h5_res_1/xkcp_common/gzyy_zsy_1/app/copywriting.json",
+  "https://l1rss.czbanbantong.com/h5_res_1/xkcp_common/gzyy_zsy_1/rules/grade_ability.json"
+ ],
+ "urls": [
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/internal/config.52d36.json",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/internal/import/05/05464a930.3c4b0.json",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/internal/index.52d36.js",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/internal/native/02/0275e94c-56a7-410f-bd1a-fc7483f7d14a.cea68.png",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/main/config.fa4e5.json",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/main/import/0f/0f92298d6.6dc62.json",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/main/index.fa4e5.js",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/main/native/11/11b347bb-64b2-4452-911f-b9851d9f30e9.c8108.png",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/main/native/17/1730f2ea4.80c71.png",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/main/native/1b/1b1e75b7f.f8d27.png",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/main/native/7f/7f50492b-ae4d-4672-a49e-fc93321bcd2f.426c0.png",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/config.4eac7.json",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/import/09/09d03130a.81b03.json",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/index.4eac7.js",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/04/04b3b1ad-1991-4edb-9c0c-516cf6d2f374.dab69.mp3",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/14/14c065000.d290a.png",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/45/45662459-f32e-4b25-8934-c094eee08fa6.af95e.mp3",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/4d/4d02036b-f558-4d3d-bc02-f4f5d3ee6ddc.2d47f.mp3",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/80/80ba4a11-2a95-4855-aee5-7698f45071e5.63f94.mp3",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/90/90f226c2-27ed-4543-8cbc-f81ae76c534e.f4e37.mp3",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/9a/9a9cb3b8-c3f0-4340-8ea9-cf1bda83a6d5.3ab85.mp3",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/a6/a6b4135b-7890-408c-b9a4-0299799c779f.16432.mp3",
+  "https://l1rss.czbanbantong.com/h5_release_1/gzyy_zsy_1/assets/resources/native/ad/ade9e5e2-7e7e-4191-8b45-a79273a8455b.35ad0.mp3"
+ ]
+}

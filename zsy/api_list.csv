@@ -1,0 +1,37 @@
+board,app_or_book,interface,method,read_or_write,params,return_sketch,tested_result,note
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/user/step,GET,读,appCode,{turn_case,turn_follow,new_flg},200 {0,0,0},
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/user/val,GET,读,appCode(+taskId),{date_init,re_test_val,val_cur,val_init,val_max},200 全 -1/0,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v3/user/val,GET,读,appCode,val 详情,-,同族接口
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/user/first/val,POST,写(禁调),appCode+定级作答,val_init,未调,首测定级写
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/user/val/reduce,POST,写(禁调),appCode+本轮结果,val_cur,未调,val 加减
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/test/word/info,GET,读,appCode&stage=0001|0002|0003,词条数组(47字段),200 165/200/200 词,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v3/test/word/info,GET,读,appCode&grade=0003..0013,词条数组,200 26/23/43/32/49/69/37 词,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/follow/word/info,GET,读,appCode(+turn),追踪测词表,-,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/paper/test/word,GET,读,appCode&turn,本轮词单,-,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/scheme/data,GET,读,appCode&turn=1,{turn,turnReview,turnValDown,scheme[]},200 scheme 空,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/scheme/info/word/paper,GET,读,appCode&turn,自适应卷,-,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/scheme/info/item,GET,读,appCode&itemId,单题,-,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/scheme/test/result,POST,写(禁调),作答体,批阅结果,未调,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/study/result,GET,读,appCode,{val_init,val_cur,word_up,vocab_up,turn,scheme,follow,big,small,rate,day},200 全 0,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/turn/result,GET,读,appCode,turn 结果,200 data:null,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/history/result,GET,读,appCode,历史,404 page not found,服务端未部署
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v4/turn/review/ok,GET,读(校验型),appCode+turn,ok,200 code 40001 参数错误,缺参
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v4/turn/flg/new,POST,写(禁调),appCode,new_flg,未调,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v4/turn/review,POST,写(禁调),appCode,review 结果,未调,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v4/user/stat/word,GET,读,appCode,词量统计,-,与 stat/day 同族
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v4/user/stat/day,GET,读,appCode,日统计,200 [],
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v2/user/val/record,GET,读,appCode,曲线点,200 [{turn:0,val:0}],
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/v3/grade/val/list,GET,读,appCode,11 档参考 val,200 0003=99..0013=1386.46,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/s/qwrongbook/v1/wrongWord,GET,读,type=27&limit=5&start=0,分页体,200 total 0,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/t/questions/v1/sys/createLearningPlan,POST,写(禁调),学情,计划,未调,
+AI自适应提分,gzyy_zsy_1,/gw/capp/api/eng/ai/t/improve/en/homework/v1/setStatus,POST,写(禁调),状态,ok,未调,
+AI自适应提分,gzyy_zsy_1,/h5_res_1/xkcp_common/gzyy_zsy_1/rules/*.json,GET,读,7 张参数表,json,200 全部取回,静态资源
+AI自适应提分,gzyy_zsy_1,/h5_res_1/gzyy_zsy_1/res/{id%300}/{id}/{md5(word)}.mp3,GET,读,词 id + md5,mp3,200 526/526,发音
+目录/课程,任意 appId,/gw/rescenterapi/nrms/rms/v1/catalogue/cat_subject_message,GET,读,appId,课程卡信息,200 19/19 板块,
+目录/课程,任意 appId,/gw/rescenterapi/nrms/rms/v1/catalogue/list_catalogue_by_parent,GET,读,parentIds&pageNum&pageSize,{content[],total,pages},200 键为 content,
+目录/课程,bookId,/gw/rescenterapi/nrms/rms/v1/catalogue/get_subject_cats,GET,读,bookId,data.childList 树,200 全量树,
+目录/课程,任意,/gw/rescenterapi/nrms/rms/v1/catalogue/cat_records/get_common_records,GET,读,catId&purpose&appId,学习进度,-,
+目录/课程,任意,/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id,GET,读,id,mediaFile.playUrl 封面,200 仅封面,
+目录/课程,任意,/gw/rescenterapi/nrms/rms/v1/catalogue/promoteInfo_by_id,GET,读,id,{},200 data 空,
+目录/课程,任意,/gw/rmsreses/play_list,GET,读,resId&ct=1&filterType=0&teachFlag=0&detailPreviewType=0,{list:[]},200 空,
+目录/课程,任意,/gw/ucsapi/pd-grant/user/buy/prod,GET,读,prodId,购买态,-,

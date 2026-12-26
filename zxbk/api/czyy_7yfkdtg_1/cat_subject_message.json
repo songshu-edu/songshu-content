@@ -1,0 +1,144 @@
+{
+ "code": "200",
+ "message": "操作成功",
+ "data": {
+  "createTime": "2024-10-31 13:20:16",
+  "updateTime": "2025-07-08 13:31:56",
+  "createName": "吉松歌",
+  "updateName": "吉松歌",
+  "id": "czyy_7yfkdtg_1",
+  "name": "七年级语法考点通关",
+  "type": 5,
+  "subType": 11,
+  "itemOrder": 1,
+  "status": 1,
+  "level": 1,
+  "parentId": "0",
+  "note": "精准学练测，25小时掌握七年级语法必考考点",
+  "tagValues": [
+   "1437964718571553-1437964718571585",
+   "1437964718571553-1437964794069025",
+   "volume-0001",
+   "volume-0002",
+   "v-2",
+   "obj-1361504083378310",
+   "grade-0007",
+   "obj-1361504083378278",
+   "subject-0003",
+   "section-0002",
+   "v-5"
+  ],
+  "esjobFlag": 0,
+  "auditStatus": 0,
+  "refType": 0,
+  "templateId": "1545416921317101a",
+  "appendixItem": {
+   "safeArea": "0",
+   "fullScreenLoad": "0",
+   "nest": "0",
+   "mobileUrl": "/h5_release_1/tqmsui_english_grammar?action=czyy_7yfkdtg_1",
+   "openWithVideo": "0",
+   "landscape": "0",
+   "returnBtn": "0"
+  },
+  "dependWay": 0,
+  "freeNumber": 3,
+  "scoreLevel": 1,
+  "subTypeName": "书",
+  "tags": [
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "1437964718571553",
+    "enumCode": "1437964718571585",
+    "enumName": "题库",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "1437964718571553",
+    "enumCode": "1437964794069025",
+    "enumName": "学科产品生产系统",
+    "tagName": "专题目录后台应用系统"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "grade",
+    "enumCode": "0007",
+    "enumName": "七年级",
+    "tagName": "年级"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378278",
+    "enumName": "学生",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "obj",
+    "enumCode": "1361504083378310",
+    "enumName": "家长",
+    "tagName": "适用对象"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "section",
+    "enumCode": "0002",
+    "enumName": "初中",
+    "tagName": "学段"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "subject",
+    "enumCode": "0003",
+    "enumName": "英语",
+    "tagName": "科目"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "2",
+    "enumName": "联通vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "v",
+    "enumCode": "5",
+    "enumName": "学科vip",
+    "tagName": "vip名称"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0001",
+    "enumName": "上册",
+    "tagName": "册次"
+   },
+   {
+    "itemCode": "czyy_7yfkdtg_1",
+    "itemType": 1,
+    "tagId": "volume",
+    "enumCode": "0002",
+    "enumName": "下册",
+    "tagName": "册次"
+   }
+  ],
+  "smallMediaFile": {
+   "fileCode": "1735001165021",
+   "fullUrl": "https://ncp.czbanbantong.com/qgoss/sysres/nrms/nrms/20241224/1735001165021.png"
+  },
+  "isNew": 1
+ }
+}

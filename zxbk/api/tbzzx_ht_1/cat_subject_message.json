@@ -1,0 +1,6 @@
+{
+ "code": "500",
+ "message": "catalogue is not exist",
+ "subCode": "500",
+ "subMsg": "url=https://api.youxuegaoshou.com:9080/rms/v1/catalogue/cat_subject_message,message=catalogue is not exist"
+}
