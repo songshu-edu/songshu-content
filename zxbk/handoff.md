@@ -10,7 +10,7 @@
 |---|---|
 | 仓库 | https://github.com/songshu-edu/songshu-content |
 | Release | https://github.com/songshu-edu/songshu-content/releases/tag/zxbk-2024-2612 |
-| 最新 commit | `89bce369a3151050e1a6e680b0bf9bdd8adb98d9` |
+| 提交历史 | https://github.com/songshu-edu/songshu-content/commits/main （本批次 4 次；附件与 Release 不随 commit 变化） |
 | 目录约定 | `zxbk/` = 专项板块；`zsy/` = AI 自适应算法 |
 
 ## 2. 附件清单（8 卷，已 sha256 与 Range 206 双验）

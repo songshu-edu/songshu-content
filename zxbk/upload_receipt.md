@@ -3,7 +3,7 @@
 - 时间：2026-12-26 21:49（UTC+8）
 - 仓库：https://github.com/songshu-edu/songshu-content （公开）
 - Release：https://github.com/songshu-edu/songshu-content/releases/tag/zxbk-2024-2612
-- 最新 commit：`89bce369a3151050e1a6e680b0bf9bdd8adb98d9`
+- 提交历史：https://github.com/songshu-edu/songshu-content/commits/main （本批次共 4 次提交：首次建档 → 主体文件 → 报告/缺口更新 → 回执与交接单）
 - 提交方式：**REST API + Git Data API**（本机 git 协议不通，全程未用 git push）
 - 本地总量：**2331 文件 / 82552305 B（78.7 MB）**
 
