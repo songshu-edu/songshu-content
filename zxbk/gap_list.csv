@@ -1,21 +1,85 @@
-板块,缺什么,试了哪些入口,各入口返回,判定,下一步
-拓展区·牛津自然拼读,appId 与内部构成（页面标题/讲次/形态）,真机首页拓展区点击（坐标 310×880@1200宽）,点击前 adb 断开：HA2CQEY6 offline，adb reconnect/connect 均失败,抓取失败待重试,恢复 USB 调试后单片点开读 URL 即得 appId
-拓展区·典范英语阅读,appId 与内部构成,同上（890×880）,同上,抓取失败待重试,同上
-拓展区·新概念英语1,appId 与内部构成,同上（310×1180）,同上,抓取失败待重试,同上
-拓展区·新概念英语2,appId 与内部构成,同上（890×1180）,同上,抓取失败待重试,同上
-拓展区·英语视听,appId 与内部构成,同上（310×1490）,同上,抓取失败待重试,同上
-拓展区·英语晨读,appId 与内部构成,同上（890×1490）,同上,抓取失败待重试,同上
-AI单词速记,整包（bundle 名单未知，无法 loadDir 全量）,CDN 枚举 index.html（l1rss / www 双源）,+ index.html 200 但 _CCSettings 无 bundleVers，settings.js 不存在（走 src/settings.js 仅 jsb 分支）,需授权账号,需真机进 AI单词速记 页，用 CDP 抓 Network 得真实 bundle 名后再整包
-AI单词速记（API 侧）,产品码 xxyy_zxdcsj_1 的 H5 目录,l1rss / www 双源 /h5_release_1/xxyy_zxdcsj_1/index.html,两源均 404,源站未提供（该码非独立 H5 目录）,改为从 xxyy_dcsj_1 壳内跳转获取
-小学产品码 xxyy_xsxsc8z_1,H5 目录,l1rss / www 双源,两源均 404,源站未提供（仅作 API appCode 用）,无需取
-趣味语法课（小学语法）,正片（视频/互动课件）,get_subject_cats?bookId=6539940740965296749（课程树 127 节点/42 章/84 叶）；find_by_id?；promoteInfo_by_id?；rmsreses/play_list?resId=,树 200；find_by_id 200 仅 mediaFile.playUrl 封面 png；promoteInfo_by_id 200 {"data":{}}；play_list 200 {"list":[]}；叶子 itemDTOList [],需授权账号（判定：结构在、正片未开放给本账号）,用已购账号或在真机点开单讲再看一次
-自然拼读 L1 / L2,讲次正片（视频）,get_subject_cats?bookId=5586016822212654757 / 5948341294095367308；play_list；promoteInfo_by_id,"树 200（L2 13 节点/11 叶，页面写“共11讲（全）”）；play_list 空；promoteInfo 空",需授权账号,同上
-自然拼读 L3,视频正片（Cocos 内 video 资源以外）,整包已取 1169 文件/36.17MB；config 对账 paths=2065 全对,-,源站未提供（视频不在包内，走播放器 playUrl）,如需视频另走 play_list（空）
-考点通关三阶,87 考点的题目正片（题库）,get_subject_cats（47/20/20 全拿到）；find_by_id；promoteInfo_by_id；play_list；qwrongbook,树 200；其余同上为空,需授权账号（题目由做题流程下发）,题库不可枚举，只能通过做题拿
-提分系统课,427 考点（卡面口径）,get_subject_cats ×3 课（8+67+12=87）；卡面文案“精准锁定427个考点”,树 200 且三课叶数合计 87,源站未提供（427 为营销口径，实际 87）,报告如实写 87
-AI自适应提分,题库全集,v2/scheme/data / paper / item / qwrongbook,学案只对当前账号当前轮下发；错词本可翻页但 total=0；卷需 code,需授权账号,题目只能做题获得
-AI自适应提分,/v2/history/result,三镜像 × 双 UA,均 404 page not found,源站未提供（服务端未部署）,
-AI自适应提分,词条图片文件名规律,/h5_res_1/gzyy_zsy_1/res/{id%300}/{id}/{id}.jpg 及 {word}.jpg 变体,均 404（发音 mp3 同规则 200）,抓取失败待重试,下一步从 imgName 字段值直接拼；或用 CDP 抓真实图片请求
-AI自适应提分,追踪测间隔常数 N,主逻辑 JS 全文检索,前端无该常量（服务端下发）,源站未提供（在服务端）,复刻时自定 N=4
-AI自适应提分,aporia_ability 表内容,/h5_res_1/xkcp_common/gzyy_zsy_1/rules/aporia_ability.json,200 但内容为 []（2 字节）,源站未提供（空表，线上未启用）,无需取
-国际音标 三份（xxyy_yinbiao_1 / czyy_yinbiao_1 / gzyy_gjyb_1）,只取了一份资产,三份资源清单逐字节比对,-,源站未提供差异（三份完全一致）,无需重复取；三份的接口数据已分开存
+﻿"缺口ID","板块","类别","判定（建议，最终由入库线定）","缺什么","试过哪些入口","原因原文（URL + 状态码 + 返回体原文）","下一步"
+"G01","拓展区·牛津自然拼读","本轮没取","本轮没取（不是取不到）","appId、页面标题、讲次与内部构成","真机首页拓展区卡片位（1200 宽图坐标 310×880）","设备侧原文：adb devices -> 'HA2CQEY6	offline' / 'HA2F1GC0	device'；adb reconnect offline -> 'reconnecting HA2CQEY6' 后 devices 仅剩 HA2F1GC0；adb connect 127.0.0.1:5555 -> 'cannot connect to 127.0.0.1:5555: 由于目标计算机积极拒绝，无法连接。 (10061)'；adb mdns services -> 'List of discovered mdns services'（空）。本条目未发起任何 HTTP 请求：卡片为原生自绘、uiautomator 取不到文字，appId 只能点开页面从 WebView URL 拿，设备掉线即无法获得。","恢复 HA2CQEY6 后单卡点开，读 WebView URL 得 appId，再按 B/C 类流程取"
+"G02","拓展区·典范英语阅读","本轮没取","本轮没取（不是取不到）","同上","真机拓展区（890×880）","设备侧原文：adb devices -> 'HA2CQEY6	offline' / 'HA2F1GC0	device'；adb reconnect offline -> 'reconnecting HA2CQEY6' 后 devices 仅剩 HA2F1GC0；adb connect 127.0.0.1:5555 -> 'cannot connect to 127.0.0.1:5555: 由于目标计算机积极拒绝，无法连接。 (10061)'；adb mdns services -> 'List of discovered mdns services'（空）。本条目未发起任何 HTTP 请求：卡片为原生自绘、uiautomator 取不到文字，appId 只能点开页面从 WebView URL 拿，设备掉线即无法获得。","同上"
+"G03","拓展区·新概念英语1","本轮没取","本轮没取（不是取不到）","同上","真机拓展区（310×1180）","设备侧原文：adb devices -> 'HA2CQEY6	offline' / 'HA2F1GC0	device'；adb reconnect offline -> 'reconnecting HA2CQEY6' 后 devices 仅剩 HA2F1GC0；adb connect 127.0.0.1:5555 -> 'cannot connect to 127.0.0.1:5555: 由于目标计算机积极拒绝，无法连接。 (10061)'；adb mdns services -> 'List of discovered mdns services'（空）。本条目未发起任何 HTTP 请求：卡片为原生自绘、uiautomator 取不到文字，appId 只能点开页面从 WebView URL 拿，设备掉线即无法获得。","同上"
+"G04","拓展区·新概念英语2","本轮没取","本轮没取（不是取不到）","同上","真机拓展区（890×1180）","设备侧原文：adb devices -> 'HA2CQEY6	offline' / 'HA2F1GC0	device'；adb reconnect offline -> 'reconnecting HA2CQEY6' 后 devices 仅剩 HA2F1GC0；adb connect 127.0.0.1:5555 -> 'cannot connect to 127.0.0.1:5555: 由于目标计算机积极拒绝，无法连接。 (10061)'；adb mdns services -> 'List of discovered mdns services'（空）。本条目未发起任何 HTTP 请求：卡片为原生自绘、uiautomator 取不到文字，appId 只能点开页面从 WebView URL 拿，设备掉线即无法获得。","同上"
+"G05","拓展区·英语视听","本轮没取","本轮没取（不是取不到）","同上","真机拓展区（310×1490）","设备侧原文：adb devices -> 'HA2CQEY6	offline' / 'HA2F1GC0	device'；adb reconnect offline -> 'reconnecting HA2CQEY6' 后 devices 仅剩 HA2F1GC0；adb connect 127.0.0.1:5555 -> 'cannot connect to 127.0.0.1:5555: 由于目标计算机积极拒绝，无法连接。 (10061)'；adb mdns services -> 'List of discovered mdns services'（空）。本条目未发起任何 HTTP 请求：卡片为原生自绘、uiautomator 取不到文字，appId 只能点开页面从 WebView URL 拿，设备掉线即无法获得。","同上"
+"G06","拓展区·英语晨读","本轮没取","本轮没取（不是取不到）","同上","真机拓展区（890×1490）","设备侧原文：adb devices -> 'HA2CQEY6	offline' / 'HA2F1GC0	device'；adb reconnect offline -> 'reconnecting HA2CQEY6' 后 devices 仅剩 HA2F1GC0；adb connect 127.0.0.1:5555 -> 'cannot connect to 127.0.0.1:5555: 由于目标计算机积极拒绝，无法连接。 (10061)'；adb mdns services -> 'List of discovered mdns services'（空）。本条目未发起任何 HTTP 请求：卡片为原生自绘、uiautomator 取不到文字，appId 只能点开页面从 WebView URL 拿，设备掉线即无法获得。","同上"
+"G07","AI单词速记（Cocos 壳 xxyy_dcsj_1）","取不到","源站没上线（构建无 bundleVers，web 侧不可枚举）","bundle 名单 → 无法 loadDir 全量整包（仅能取壳 3 个内置 bundle）","index.html / src/settings.js（5 主机 × 双 UA）","UA=mobile GET https://l1rss.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js -> 200 | window._CCSettings={platform:""web-mobile"",groupList:[""default"",""share""],collisionMatrix:[[false],[false,false]],hasResourcesBundle:true,hasStartSceneBundle:fals  ‖  UA=mobile GET https://ncp.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js -> 404 | <html>
+ <head><title>404 Not Found</title></head>
+ <body bgcolor=""white"">
+ <center><h1>404 Not Found</h1></center>
+ <hr><center>nginx</center>
+ </body>
+ </html>  ‖  UA=mobile GET https://vfs.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js -> 404 | <html>
+ <head><title>404 Not Found</title></head>
+ <body bgcolor=""white"">
+ <center><h1>404 Not Found</h1></center>
+ <hr><center>nginx</center>
+ </body>
+ </html>  ‖  UA=mobile GET https://public.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js -> 503 | <html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html>   ‖  UA=mobile GET https://www.youxuegaoshou.com/h5_release_1/xxyy_dcsj_1/src/settings.js -> 200 | window._CCSettings={platform:""web-mobile"",groupList:[""default"",""share""],collisionMatrix:[[false],[false,false]],hasResourcesBundle:true,hasStartSceneBundle:fals  ‖  UA=mobile GET https://l1rss.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html -> 200 | <!doctype html>
+ <html>
+   <head>
+     <meta charset=""utf-8"" />
+ 
+      <style type=""text/css""> html {
+   -ms-touch-action: none;
+ }
+ 
+ body, canvas, div {
+   d  ‖  UA=mobile GET https://ncp.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html -> 404 | <html>
+ <head><title>404 Not Found</title></head>
+ <body bgcolor=""white"">
+ <center><h1>404 Not Found</h1></center>
+ <hr><center>nginx</center>
+ </body>
+ </html>  ‖  UA=mobile GET https://vfs.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html -> 404 | <html>
+ <head><title>404 Not Found</title></head>
+ <body bgcolor=""white"">
+ <center><h1>404 Not Found</h1></center>
+ <hr><center>nginx</center>
+ </body>
+ </html>  ‖  UA=mobile GET https://public.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html -> 503 | <html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html>   ‖  UA=mobile GET https://www.youxuegaoshou.com/h5_release_1/xxyy_dcsj_1/index.html -> 200 | <!doctype html>
+ <html>
+   <head>
+     <meta charset=""utf-8"" />
+ 
+      <style type=""text/css""> html {
+   -ms-touch-action: none;
+ }
+ 
+ body, canvas, div {
+   d  ‖  补充复核：GET https://l1rss.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js -> 200，308 B，内容为 window._CCSettings={platform:""web-mobile"",groupList:[""default"",""share""],collisionMatrix:[[false],[false,false]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:""db://assets/Scene/Loading.fire""…} —— 全文**无 bundleVers 字段**，故无法得到 bundle 名单，loadDir 全量枚举不可行。","改走真机：点开 AI单词速记 页，用 CDP Network 抓真实 bundle 请求名后按名 loadBundle"
+"G08","AI单词速记 产品码目录 xxyy_zxdcsj_1","取不到","声明了但 404（该码无独立 H5 目录）","独立 H5 目录（判断其是否为独立应用）","index.html（5 主机 × 双 UA）","UA=mobile GET https://l1rss.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html -> 404 |   ‖  UA=mobile GET https://ncp.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html -> 404 | <html>
+ <head><title>404 Not Found</title></head>
+ <body bgcolor=""white"">
+ <center><h1>404 Not Found</h1></center>
+ <hr><center>nginx</center>
+ </body>
+ </html>  ‖  UA=mobile GET https://vfs.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html -> 404 | <html>
+ <head><title>404 Not Found</title></head>
+ <body bgcolor=""white"">
+ <center><h1>404 Not Found</h1></center>
+ <hr><center>nginx</center>
+ </body>
+ </html>  ‖  UA=mobile GET https://public.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html -> 503 | <html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html>   ‖  UA=mobile GET https://www.youxuegaoshou.com/h5_release_1/xxyy_zxdcsj_1/index.html -> 404 | ","无需再取：该码只作 appId/appCode 用，壳在 xxyy_dcsj_1"
+"G09","小学产品码 xxyy_xsxsc8z_1","取不到","声明了但 404（仅作 appCode/参数表键）","独立 H5 目录","index.html（5 主机 × 双 UA）","UA=mobile GET https://l1rss.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html -> 404 |   ‖  UA=mobile GET https://ncp.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html -> 404 | <html>
+ <head><title>404 Not Found</title></head>
+ <body bgcolor=""white"">
+ <center><h1>404 Not Found</h1></center>
+ <hr><center>nginx</center>
+ </body>
+ </html>  ‖  UA=mobile GET https://vfs.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html -> 404 | <html>
+ <head><title>404 Not Found</title></head>
+ <body bgcolor=""white"">
+ <center><h1>404 Not Found</h1></center>
+ <hr><center>nginx</center>
+ </body>
+ </html>  ‖  UA=mobile GET https://public.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html -> 503 | <html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html>   ‖  UA=mobile GET https://www.youxuegaoshou.com/h5_release_1/xxyy_xsxsc8z_1/index.html -> 404 | ","无需再取：score_raise.json 里它只是键，壳仍是 gzyy_zsy_1"
+"G10","趣味语法课（小学语法）正片","取不到","付费墙挡住（结构在、正片未对该账号开放）","单讲视频/互动课件","play_list（4 种路径）× find_by_id × promoteInfo_by_id","UA=mobile GET https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=6539940740965296749&ct=1&filterType=0&teachFlag=0&detailPreviewType=0 -> 404 | {""error_msg"":""404 Route Not Found""}   ‖  UA=mobile GET https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/promoteInfo_by_id?id=6539940740965296749 -> 200 | {""code"":""200"",""message"":""操作成功"",""data"":{""promoteMediaFiles"":[],""descriptionMediaFiles"":[{""createTime"":""2022-08-05 16:23:55"",""updateTime"":""2026-01-09 00:24:39"",""c  ‖  UA=mobile GET https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=6539940740965296749 -> 200 | {""code"":""200"",""message"":""操作成功"",""data"":{""createTime"":""2022-08-04 18:06:34"",""updateTime"":""2026-09-03 10:45:39"",""createName"":""姬元元"",""updateName"":""李娟"",""id"":""65399407  ‖  补充复核（play_list 路由命中测试）：GET https://www.youxuegaoshou.com/nrmsui/resourceapl/student/play_list?resId=5948341294095367308&... -> 200 但返回 SPA 首页 HTML（<!DOCTYPE html><html lang=""en"">…），非 JSON 接口；GET https://www.youxuegaoshou.com/gw/nrmsui/resourceapl/student/play_list?... -> 404 {""error_msg"":""404 Route Not Found""}；GET https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=... （带 token / 不带 token）-> 均 404 {""error_msg"":""404 Route Not Found""}；GET https://l1rss.czbanbantong.com/gw/rmsreses/play_list?resId=... -> 404 <!DOCTYPE HTML PUBLIC ""-//IETF//DTD HTML 2.0//EN""> … <h1>Not Found</h1>","用已购账号或在真机点开单讲，看视频请求 URL（playUrl）后再取"
+"G11","自然拼读 L1/L2 正片","取不到","付费墙挡住","讲次视频/互动","play_list × courseDetail × find_by_id","UA=mobile GET https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=5948341294095367308&ct=1&filterType=0&teachFlag=0&detailPreviewType=0 -> 404 | {""error_msg"":""404 Route Not Found""}   ‖  UA=mobile GET https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=5586016822212654757&ct=1&filterType=0&teachFlag=0&detailPreviewType=0 -> 404 | {""error_msg"":""404 Route Not Found""}   ‖  UA=mobile GET https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=5948341294095367308 -> 200 | {""code"":""200"",""message"":""操作成功"",""data"":{""createTime"":""2022-01-12 11:58:11"",""updateTime"":""2026-11-05 14:28:40"",""createName"":""王 蕾"",""updateName"":""李 娟"",""id"":""5948341  ‖  补充复核：GET https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=5948341294095367308 / ?resId=5586016822212654757 -> 均 404 {""error_msg"":""404 Route Not Found""}（带 token 与不带 token 相同）；GET https://www.youxuegaoshou.com/nrmsui/resourceapl/student/courseDetail?item={""bookId"":""5948341294095367308""} -> 200 返回 SPA 首页 HTML（课程页壳，不含讲次数据）。","同上"
+"G12","核心考点通关 题目正片","取不到","付费墙挡住（题目由做题流程下发）","87 考点对应题目","play_list × find_by_id × get_subject_cats 叶子","UA=mobile GET https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=9061567992371307321&ct=1&filterType=0&teachFlag=0&detailPreviewType=0 -> 404 | {""error_msg"":""404 Route Not Found""}   ‖  UA=mobile GET https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=9061567992371307321 -> 200 | {""code"":""200"",""message"":""操作成功"",""data"":{""createTime"":""2024-11-05 17:04:22"",""updateTime"":""2026-06-11 15:07:31"",""createName"":""田会芳"",""updateName"":""李 娟"",""id"":""9061567  ‖  补充复核：GET https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=9061567992371307321 -> 404 {""error_msg"":""404 Route Not Found""}；find_by_id 200 返回体仅课程元数据（createName/updateName/updateTime…），无 itemDTOList 内容；叶子 itemDTOList 为 []（来自 get_subject_cats 200 返回体）。","做题账号实做一遍，抓 scheme/paper 请求体"
+"G13","自适应提分 history/result","取不到","源站没上线（服务端未部署）","历史结果接口","3 主机 × 双 UA × 带/不带 token","UA=mobile GET https://l1rss.czbanbantong.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1 -> 404 | <!DOCTYPE HTML PUBLIC ""-//IETF//DTD HTML 2.0//EN""> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /gw/capp/api/  ‖  UA=mobile GET https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1 -> 404 | 404 page not found  ‖  UA=mobile GET https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1 -> 401 | {""code"":401,""message"":""Missing JWT token in request""} ","无需再取：前端已调用但服务端 404，属未部署功能"
+"G14","自适应提分 词条图片","取不到","路径未命中待重试（命名规律未解开）","词条配图（imgName 对应文件）","{id}.jpg / {word}.jpg 两种命名 × 双主机","UA=mobile GET https://l1rss.czbanbantong.com/h5_res_1/gzyy_zsy_1/res/39/39/39.jpg -> 404 | <!DOCTYPE HTML PUBLIC ""-//IETF//DTD HTML 2.0//EN""> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzy  ‖  UA=mobile GET https://l1rss.czbanbantong.com/h5_res_1/gzyy_zsy_1/res/39/39/if.jpg -> 404 | <!DOCTYPE HTML PUBLIC ""-//IETF//DTD HTML 2.0//EN""> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzy  ‖  UA=mobile GET https://www.youxuegaoshou.com/h5_res_1/gzyy_zsy_1/res/39/39/39.jpg -> 404 | <!DOCTYPE HTML PUBLIC ""-//IETF//DTD HTML 2.0//EN""> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzy","读 imgName 字段值直接拼；或真机 CDP 抓真实图片请求"
+"G15","自适应提分 aporia_ability 表","取不到","源站没上线（表在、内容空）","难点→能力参数","rules/aporia_ability.json × 5 主机","UA=mobile GET https://l1rss.czbanbantong.com/h5_res_1/xkcp_common/gzyy_zsy_1/rules/aporia_ability.json -> 200 | []","无需再取：内容就是空数组"
+"G16","自适应提分 题库枚举","取不到","路径未命中待重试（题目服务端按轮下发）","题库/学案全集","scheme/data、wrongWord 多路径 × 带/不带 token","UA=mobile GET https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/scheme/data?appCode=gzyy_zsy_1&turn=1 -> 200 | {""code"":0,""msg"":"""",""data"":{""turn"":1,""turnReview"":0,""turnValDown"":0,""scheme"":[]}}  ‖  UA=mobile GET https://api.youxuegaoshou.com/gw/capp/api/eng/ai/s/qwrongbook/v1/wrongWord?type=27&limit=5&start=0&appCode=gzyy_zsy_1 -> 404 | 404 page not found  ‖  补充复核（错词本路由）：GET https://api.youxuegaoshou.com/gw/capp/api/eng/ai/s/qwrongbook/v1/wrongWord?type=27&limit=5&start=0 （带 token）-> 404 '404 page not found'；不带 token -> 401 {""message"":""Missing JWT token in request"",""code"":401}；追加 &appCode=gzyy_zsy_1 -> 仍 404 '404 page not found'。注：早前记录该接口曾返回 200 {""total"":0,""list"":[],""pageNum"":…,""pages"":…}，本轮同一路径未能复现，判为路径/参数待重试，未据此断言题库为空。","做题流程内抓包取当轮 scheme；或申请内容侧协助"

@@ -1,0 +1,700 @@
+[
+ {
+  "gap_id": "G01",
+  "area": "拓展区·牛津自然拼读",
+  "verdict": "本轮没取（设备掉线）",
+  "probes": []
+ },
+ {
+  "gap_id": "G02",
+  "area": "拓展区·典范英语阅读",
+  "verdict": "本轮没取（设备掉线）",
+  "probes": []
+ },
+ {
+  "gap_id": "G03",
+  "area": "拓展区·新概念英语1",
+  "verdict": "本轮没取（设备掉线）",
+  "probes": []
+ },
+ {
+  "gap_id": "G04",
+  "area": "拓展区·新概念英语2",
+  "verdict": "本轮没取（设备掉线）",
+  "probes": []
+ },
+ {
+  "gap_id": "G05",
+  "area": "拓展区·英语视听",
+  "verdict": "本轮没取（设备掉线）",
+  "probes": []
+ },
+ {
+  "gap_id": "G06",
+  "area": "拓展区·英语晨读",
+  "verdict": "本轮没取（设备掉线）",
+  "probes": []
+ },
+ {
+  "gap_id": "G07",
+  "area": "AI单词速记 settings.js",
+  "verdict": "源站没上线（jsb 分支专用，web 无此文件）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://l1rss.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 200,
+    "bytes": 308,
+    "ctype": "application/javascript",
+    "body_head": "window._CCSettings={platform:\"web-mobile\",groupList:[\"default\",\"share\"],collisionMatrix:[[false],[false,false]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:\"db://assets/Scene/Loading.fire\",orientation:\"portrait"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://l1rss.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 200,
+    "bytes": 308,
+    "ctype": "application/javascript",
+    "body_head": "window._CCSettings={platform:\"web-mobile\",groupList:[\"default\",\"share\"],collisionMatrix:[[false],[false,false]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:\"db://assets/Scene/Loading.fire\",orientation:\"portrait"
+   },
+   {
+    "ua": "mobile",
+    "url": "https://ncp.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://ncp.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://vfs.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://vfs.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://public.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 503,
+    "bytes": 107,
+    "ctype": "text/html",
+    "body_head": "<html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html> "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://public.czbanbantong.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 503,
+    "bytes": 107,
+    "ctype": "text/html",
+    "body_head": "<html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html> "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://www.youxuegaoshou.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 200,
+    "bytes": 308,
+    "ctype": "application/javascript",
+    "body_head": "window._CCSettings={platform:\"web-mobile\",groupList:[\"default\",\"share\"],collisionMatrix:[[false],[false,false]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:\"db://assets/Scene/Loading.fire\",orientation:\"portrait"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://www.youxuegaoshou.com/h5_release_1/xxyy_dcsj_1/src/settings.js",
+    "status": 200,
+    "bytes": 308,
+    "ctype": "application/javascript",
+    "body_head": "window._CCSettings={platform:\"web-mobile\",groupList:[\"default\",\"share\"],collisionMatrix:[[false],[false,false]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:\"db://assets/Scene/Loading.fire\",orientation:\"portrait"
+   },
+   {
+    "ua": "mobile",
+    "url": "https://l1rss.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 200,
+    "bytes": 13145,
+    "ctype": "text/html;charset=utf-8",
+    "body_head": "<!doctype html>\r <html>\r   <head>\r     <meta charset=\"utf-8\" />\r \r      <style type=\"text/css\"> html {\r   -ms-touch-action: none;\r }\r \r body, canvas, div {\r   display: block;\r   outline: none;\r   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);\r \r   user-select:"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://l1rss.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 200,
+    "bytes": 13145,
+    "ctype": "text/html;charset=utf-8",
+    "body_head": "<!doctype html>\r <html>\r   <head>\r     <meta charset=\"utf-8\" />\r \r      <style type=\"text/css\"> html {\r   -ms-touch-action: none;\r }\r \r body, canvas, div {\r   display: block;\r   outline: none;\r   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);\r \r   user-select:"
+   },
+   {
+    "ua": "mobile",
+    "url": "https://ncp.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://ncp.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://vfs.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://vfs.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://public.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 503,
+    "bytes": 107,
+    "ctype": "text/html",
+    "body_head": "<html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html> "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://public.czbanbantong.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 503,
+    "bytes": 107,
+    "ctype": "text/html",
+    "body_head": "<html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html> "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://www.youxuegaoshou.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 200,
+    "bytes": 13145,
+    "ctype": "text/html;charset=utf-8",
+    "body_head": "<!doctype html>\r <html>\r   <head>\r     <meta charset=\"utf-8\" />\r \r      <style type=\"text/css\"> html {\r   -ms-touch-action: none;\r }\r \r body, canvas, div {\r   display: block;\r   outline: none;\r   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);\r \r   user-select:"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://www.youxuegaoshou.com/h5_release_1/xxyy_dcsj_1/index.html",
+    "status": 200,
+    "bytes": 13145,
+    "ctype": "text/html;charset=utf-8",
+    "body_head": "<!doctype html>\r <html>\r   <head>\r     <meta charset=\"utf-8\" />\r \r      <style type=\"text/css\"> html {\r   -ms-touch-action: none;\r }\r \r body, canvas, div {\r   display: block;\r   outline: none;\r   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);\r \r   user-select:"
+   }
+  ]
+ },
+ {
+  "gap_id": "G08",
+  "area": "AI单词速记 产品码目录 xxyy_zxdcsj_1",
+  "verdict": "源站没上线（非独立 H5 目录）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://l1rss.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 404,
+    "bytes": 0,
+    "ctype": "text/html; charset=GBK",
+    "body_head": ""
+   },
+   {
+    "ua": "desktop",
+    "url": "https://l1rss.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 404,
+    "bytes": 0,
+    "ctype": "text/html; charset=GBK",
+    "body_head": ""
+   },
+   {
+    "ua": "mobile",
+    "url": "https://ncp.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://ncp.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://vfs.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://vfs.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://public.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 503,
+    "bytes": 107,
+    "ctype": "text/html",
+    "body_head": "<html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html> "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://public.czbanbantong.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 503,
+    "bytes": 107,
+    "ctype": "text/html",
+    "body_head": "<html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html> "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://www.youxuegaoshou.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 404,
+    "bytes": 0,
+    "ctype": "text/html; charset=GBK",
+    "body_head": ""
+   },
+   {
+    "ua": "desktop",
+    "url": "https://www.youxuegaoshou.com/h5_release_1/xxyy_zxdcsj_1/index.html",
+    "status": 404,
+    "bytes": 0,
+    "ctype": "text/html; charset=GBK",
+    "body_head": ""
+   }
+  ]
+ },
+ {
+  "gap_id": "G09",
+  "area": "小学产品码 xxyy_xsxsc8z_1 目录",
+  "verdict": "源站没上线（仅作 appCode/参数表键）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://l1rss.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 404,
+    "bytes": 0,
+    "ctype": "text/html; charset=GBK",
+    "body_head": ""
+   },
+   {
+    "ua": "desktop",
+    "url": "https://l1rss.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 404,
+    "bytes": 0,
+    "ctype": "text/html; charset=GBK",
+    "body_head": ""
+   },
+   {
+    "ua": "mobile",
+    "url": "https://ncp.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://ncp.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://vfs.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://vfs.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 404,
+    "bytes": 564,
+    "ctype": "text/html; charset=utf-8",
+    "body_head": "<html>\r <head><title>404 Not Found</title></head>\r <body bgcolor=\"white\">\r <center><h1>404 Not Found</h1></center>\r <hr><center>nginx</center>\r </body>\r </html>\r <!-- a padding to disable MSIE and Chrome friendly error page -->\r <!-- a padding to disable MSIE "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://public.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 503,
+    "bytes": 107,
+    "ctype": "text/html",
+    "body_head": "<html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html> "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://public.czbanbantong.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 503,
+    "bytes": 107,
+    "ctype": "text/html",
+    "body_head": "<html><body><h1>503 Service Unavailable</h1> No server is available to handle this request. </body></html> "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://www.youxuegaoshou.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 404,
+    "bytes": 0,
+    "ctype": "text/html; charset=GBK",
+    "body_head": ""
+   },
+   {
+    "ua": "desktop",
+    "url": "https://www.youxuegaoshou.com/h5_release_1/xxyy_xsxsc8z_1/index.html",
+    "status": 404,
+    "bytes": 0,
+    "ctype": "text/html; charset=GBK",
+    "body_head": ""
+   }
+  ]
+ },
+ {
+  "gap_id": "G10",
+  "area": "趣味语法课(小学语法) 正片 play_list",
+  "verdict": "拿不到（需授权账号/付费墙）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=6539940740965296749&ct=1&filterType=0&teachFlag=0&detailPreviewType=0",
+    "status": 404,
+    "bytes": 36,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"error_msg\":\"404 Route Not Found\"} "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=6539940740965296749&ct=1&filterType=0&teachFlag=0&detailPreviewType=0",
+    "status": 404,
+    "bytes": 36,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"error_msg\":\"404 Route Not Found\"} "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/promoteInfo_by_id?id=6539940740965296749",
+    "status": 200,
+    "bytes": 393,
+    "ctype": "application/json;charset=UTF-8",
+    "body_head": "{\"code\":\"200\",\"message\":\"操作成功\",\"data\":{\"promoteMediaFiles\":[],\"descriptionMediaFiles\":[{\"createTime\":\"2022-08-05 16:23:55\",\"updateTime\":\"2026-01-09 00:24:39\",\"createName\":\"姬元元\",\"updateName\":\"姬元元\",\"id\":\"6539940740965296899\",\"itemCode\":\"6539940740965296749\",\"ite"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/promoteInfo_by_id?id=6539940740965296749",
+    "status": 200,
+    "bytes": 393,
+    "ctype": "application/json;charset=UTF-8",
+    "body_head": "{\"code\":\"200\",\"message\":\"操作成功\",\"data\":{\"promoteMediaFiles\":[],\"descriptionMediaFiles\":[{\"createTime\":\"2022-08-05 16:23:55\",\"updateTime\":\"2026-01-09 00:24:39\",\"createName\":\"姬元元\",\"updateName\":\"姬元元\",\"id\":\"6539940740965296899\",\"itemCode\":\"6539940740965296749\",\"ite"
+   },
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=6539940740965296749",
+    "status": 200,
+    "bytes": 3443,
+    "ctype": "application/json;charset=UTF-8",
+    "body_head": "{\"code\":\"200\",\"message\":\"操作成功\",\"data\":{\"createTime\":\"2022-08-04 18:06:34\",\"updateTime\":\"2026-09-03 10:45:39\",\"createName\":\"姬元元\",\"updateName\":\"李娟\",\"id\":\"6539940740965296749\",\"name\":\"趣味语法课\",\"type\":3,\"subType\":11,\"itemOrder\":7,\"status\":1,\"level\":1,\"parentId\":\"0\","
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=6539940740965296749",
+    "status": 200,
+    "bytes": 3443,
+    "ctype": "application/json;charset=UTF-8",
+    "body_head": "{\"code\":\"200\",\"message\":\"操作成功\",\"data\":{\"createTime\":\"2022-08-04 18:06:34\",\"updateTime\":\"2026-09-03 10:45:39\",\"createName\":\"姬元元\",\"updateName\":\"李娟\",\"id\":\"6539940740965296749\",\"name\":\"趣味语法课\",\"type\":3,\"subType\":11,\"itemOrder\":7,\"status\":1,\"level\":1,\"parentId\":\"0\","
+   }
+  ]
+ },
+ {
+  "gap_id": "G11",
+  "area": "自然拼读 L1/L2 正片",
+  "verdict": "拿不到（需授权账号/付费墙）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=5948341294095367308&ct=1&filterType=0&teachFlag=0&detailPreviewType=0",
+    "status": 404,
+    "bytes": 36,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"error_msg\":\"404 Route Not Found\"} "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=5948341294095367308&ct=1&filterType=0&teachFlag=0&detailPreviewType=0",
+    "status": 404,
+    "bytes": 36,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"error_msg\":\"404 Route Not Found\"} "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=5586016822212654757&ct=1&filterType=0&teachFlag=0&detailPreviewType=0",
+    "status": 404,
+    "bytes": 36,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"error_msg\":\"404 Route Not Found\"} "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=5586016822212654757&ct=1&filterType=0&teachFlag=0&detailPreviewType=0",
+    "status": 404,
+    "bytes": 36,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"error_msg\":\"404 Route Not Found\"} "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=5948341294095367308",
+    "status": 200,
+    "bytes": 4027,
+    "ctype": "application/json;charset=UTF-8",
+    "body_head": "{\"code\":\"200\",\"message\":\"操作成功\",\"data\":{\"createTime\":\"2022-01-12 11:58:11\",\"updateTime\":\"2026-11-05 14:28:40\",\"createName\":\"王 蕾\",\"updateName\":\"李 娟\",\"id\":\"5948341294095367308\",\"name\":\"自然拼读L2\",\"type\":3,\"subType\":11,\"itemOrder\":4,\"status\":1,\"level\":1,\"parentId\":\"0"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=5948341294095367308",
+    "status": 200,
+    "bytes": 4027,
+    "ctype": "application/json;charset=UTF-8",
+    "body_head": "{\"code\":\"200\",\"message\":\"操作成功\",\"data\":{\"createTime\":\"2022-01-12 11:58:11\",\"updateTime\":\"2026-11-05 14:28:40\",\"createName\":\"王 蕾\",\"updateName\":\"李 娟\",\"id\":\"5948341294095367308\",\"name\":\"自然拼读L2\",\"type\":3,\"subType\":11,\"itemOrder\":4,\"status\":1,\"level\":1,\"parentId\":\"0"
+   }
+  ]
+ },
+ {
+  "gap_id": "G12",
+  "area": "考点通关 题目正片",
+  "verdict": "拿不到（题目由做题流程下发）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=9061567992371307321&ct=1&filterType=0&teachFlag=0&detailPreviewType=0",
+    "status": 404,
+    "bytes": 36,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"error_msg\":\"404 Route Not Found\"} "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/rmsreses/play_list?resId=9061567992371307321&ct=1&filterType=0&teachFlag=0&detailPreviewType=0",
+    "status": 404,
+    "bytes": 36,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"error_msg\":\"404 Route Not Found\"} "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=9061567992371307321",
+    "status": 200,
+    "bytes": 1437,
+    "ctype": "application/json;charset=UTF-8",
+    "body_head": "{\"code\":\"200\",\"message\":\"操作成功\",\"data\":{\"createTime\":\"2024-11-05 17:04:22\",\"updateTime\":\"2026-06-11 15:07:31\",\"createName\":\"田会芳\",\"updateName\":\"李 娟\",\"id\":\"9061567992371307321\",\"name\":\"小升初核心考点通关—基础必会\",\"type\":5,\"subType\":11,\"itemOrder\":1,\"status\":1,\"level\":2,\"pare"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/rescenterapi/nrms/rms/v1/catalogue/find_by_id?id=9061567992371307321",
+    "status": 200,
+    "bytes": 1437,
+    "ctype": "application/json;charset=UTF-8",
+    "body_head": "{\"code\":\"200\",\"message\":\"操作成功\",\"data\":{\"createTime\":\"2024-11-05 17:04:22\",\"updateTime\":\"2026-06-11 15:07:31\",\"createName\":\"田会芳\",\"updateName\":\"李 娟\",\"id\":\"9061567992371307321\",\"name\":\"小升初核心考点通关—基础必会\",\"type\":5,\"subType\":11,\"itemOrder\":1,\"status\":1,\"level\":2,\"pare"
+   }
+  ]
+ },
+ {
+  "gap_id": "G13",
+  "area": "自适应提分 history/result",
+  "verdict": "源站没上线（服务端未部署）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://l1rss.czbanbantong.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1",
+    "status": 404,
+    "bytes": 234,
+    "ctype": "text/html; charset=iso-8859-1",
+    "body_head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /gw/capp/api/eng/ai/v2/history/result was not found on this server.</p> </body></html> "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://l1rss.czbanbantong.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1",
+    "status": 404,
+    "bytes": 234,
+    "ctype": "text/html; charset=iso-8859-1",
+    "body_head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /gw/capp/api/eng/ai/v2/history/result was not found on this server.</p> </body></html> "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1",
+    "status": 404,
+    "bytes": 18,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "404 page not found"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1",
+    "status": 404,
+    "bytes": 18,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "404 page not found"
+   },
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1",
+    "status": 401,
+    "bytes": 54,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"code\":401,\"message\":\"Missing JWT token in request\"} "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/history/result?appCode=gzyy_zsy_1",
+    "status": 401,
+    "bytes": 54,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "{\"code\":401,\"message\":\"Missing JWT token in request\"} "
+   }
+  ]
+ },
+ {
+  "gap_id": "G14",
+  "area": "自适应提分 词条图片 {id}.jpg",
+  "verdict": "拿不到（命名规律未解开）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://l1rss.czbanbantong.com/h5_res_1/gzyy_zsy_1/res/39/39/39.jpg",
+    "status": 404,
+    "bytes": 234,
+    "ctype": "text/html; charset=iso-8859-1",
+    "body_head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzyy_zsy_1/res/39/39/39.jpg was not found on this server.</p> </body></html> "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://l1rss.czbanbantong.com/h5_res_1/gzyy_zsy_1/res/39/39/39.jpg",
+    "status": 404,
+    "bytes": 234,
+    "ctype": "text/html; charset=iso-8859-1",
+    "body_head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzyy_zsy_1/res/39/39/39.jpg was not found on this server.</p> </body></html> "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://l1rss.czbanbantong.com/h5_res_1/gzyy_zsy_1/res/39/39/if.jpg",
+    "status": 404,
+    "bytes": 234,
+    "ctype": "text/html; charset=iso-8859-1",
+    "body_head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzyy_zsy_1/res/39/39/if.jpg was not found on this server.</p> </body></html> "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://l1rss.czbanbantong.com/h5_res_1/gzyy_zsy_1/res/39/39/if.jpg",
+    "status": 404,
+    "bytes": 234,
+    "ctype": "text/html; charset=iso-8859-1",
+    "body_head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzyy_zsy_1/res/39/39/if.jpg was not found on this server.</p> </body></html> "
+   },
+   {
+    "ua": "mobile",
+    "url": "https://www.youxuegaoshou.com/h5_res_1/gzyy_zsy_1/res/39/39/39.jpg",
+    "status": 404,
+    "bytes": 234,
+    "ctype": "text/html; charset=iso-8859-1",
+    "body_head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzyy_zsy_1/res/39/39/39.jpg was not found on this server.</p> </body></html> "
+   },
+   {
+    "ua": "desktop",
+    "url": "https://www.youxuegaoshou.com/h5_res_1/gzyy_zsy_1/res/39/39/39.jpg",
+    "status": 404,
+    "bytes": 234,
+    "ctype": "text/html; charset=iso-8859-1",
+    "body_head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>404 Not Found</title> </head><body> <h1>Not Found</h1> <p>The requested URL /h5_res_1/gzyy_zsy_1/res/39/39/39.jpg was not found on this server.</p> </body></html> "
+   }
+  ]
+ },
+ {
+  "gap_id": "G15",
+  "area": "自适应提分 aporia_ability 空表",
+  "verdict": "源站没上线（表在内容空）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://l1rss.czbanbantong.com/h5_res_1/xkcp_common/gzyy_zsy_1/rules/aporia_ability.json",
+    "status": 200,
+    "bytes": 2,
+    "ctype": "application/json",
+    "body_head": "[]"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://l1rss.czbanbantong.com/h5_res_1/xkcp_common/gzyy_zsy_1/rules/aporia_ability.json",
+    "status": 200,
+    "bytes": 2,
+    "ctype": "application/json",
+    "body_head": "[]"
+   }
+  ]
+ },
+ {
+  "gap_id": "G16",
+  "area": "自适应提分 题库枚举",
+  "verdict": "拿不到（题目服务端下发）",
+  "probes": [
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/scheme/data?appCode=gzyy_zsy_1&turn=1",
+    "status": 200,
+    "bytes": 80,
+    "ctype": "application/json; charset=utf-8",
+    "body_head": "{\"code\":0,\"msg\":\"\",\"data\":{\"turn\":1,\"turnReview\":0,\"turnValDown\":0,\"scheme\":[]}}"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/capp/api/eng/ai/v2/scheme/data?appCode=gzyy_zsy_1&turn=1",
+    "status": 200,
+    "bytes": 80,
+    "ctype": "application/json; charset=utf-8",
+    "body_head": "{\"code\":0,\"msg\":\"\",\"data\":{\"turn\":1,\"turnReview\":0,\"turnValDown\":0,\"scheme\":[]}}"
+   },
+   {
+    "ua": "mobile",
+    "url": "https://api.youxuegaoshou.com/gw/capp/api/eng/ai/s/qwrongbook/v1/wrongWord?type=27&limit=5&start=0&appCode=gzyy_zsy_1",
+    "status": 404,
+    "bytes": 18,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "404 page not found"
+   },
+   {
+    "ua": "desktop",
+    "url": "https://api.youxuegaoshou.com/gw/capp/api/eng/ai/s/qwrongbook/v1/wrongWord?type=27&limit=5&start=0&appCode=gzyy_zsy_1",
+    "status": 404,
+    "bytes": 18,
+    "ctype": "text/plain; charset=utf-8",
+    "body_head": "404 page not found"
+   }
+  ]
+ }
+]
